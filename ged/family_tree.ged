@@ -1647,24 +1647,31 @@
 1 NAME Svetlana /Bagirova/
 2 GIVN Svetlana
 2 SURN Bagirova
+1 NAME Svetlana /Perebeynos/
+2 TYPE birth
+2 GIVN Svetlana
+2 SURN Perebeynos
+2 NOTE Family spelling: Perebeynose; Russian: Светлана Перебейнос; Ukrainian: Світлана Перебийніс
 1 NAME Svetlana /Bagirova/
 2 TYPE married
 2 GIVN Svetlana
 2 SURN Bagirova
 1 SEX F
 1 BIRT
-2 DATE 29 APR 1949
+2 DATE 29 APR 1943
+2 PLAC Ukraine
 1 DEAT
-2 DATE 2011
+2 DATE 20 OCT 2011
 1 OCCU
 1 FAMC @F6000000003244679664@
-2 PEDI birth
+2 PEDI adopted
 1 FAMS @F6000000003244718136@
 1 OBJE
 2 FILE images/people/Svetlana_Bagirova.jpg
+1 NOTE @N0038@
 1 CHAN
-2 DATE 15 NOV 2026
-3 TIME 20:08:00
+2 DATE 18 DEC 2026
+3 TIME 18:30:00
 0 @I6000000003244729420@ INDI
 1 NAME Praskovia /Gulchieva/
 2 GIVN Praskovia
@@ -6927,7 +6934,8 @@
 0 @N0014@ NOTE Military rank: Senior Lieutenant | Military unit: 261st Guards Rifle Regiment (WWII)
 1 CONT Campaign Medals: Medal "For the Defense of Stalingrad", Medal "For the Liberation of Warsaw", Medal "For the Capture of Berlin", Medal "For the Victory over Germany in the Great Patriotic War of 1941-1945"
 1 CONT Combat Orders & Badges (verified from uniform portrait): Order of the Patriotic War, Order of the Red Star, Soviet Guards Badge ("Гвардия"), and Combat Wound Stripe ("Нашивка за ранение")
-1 CONT Heritage: Born in Chikola (historically Volno-Magometanskoye), Irafsky District, North Ossetia, from the Digor-Ossetian Gulcheev (Гулчетæ / Гульчеевы) clan.
+1 CONT Military History Note: The 261st Guards Rifle Regiment (87th Guards Rifle Division, formed April 16, 1943 from the 1051st Rifle Regiment / 300th Rifle Division after Stalingrad) fought in Donbass, Crimea (Sevastopol), Lithuania, and East Prussia (Königsberg, April 1945); his wound stripe suggests a possible post-wound reassignment to a 1st Belorussian Front unit for Warsaw/Berlin (to be confirmed via TsAMO award cards on pamyat-naroda.ru).
+1 CONT Heritage & Historical Context: Born April 29, 1906 in Chikola (founded 1852 as Volno-Magometanskoye), Irafsky District, North Ossetia, from the Digor-Ossetian Gulcheev (Гулчетæ / Гульчеевы) clan — just three months after Col. V. P. Lyakhov's Jan 26, 1906 punitive artillery expedition against Volno-Magometanskoye. Chikola was occupied during WWII in Nov 1942 and liberated Jan 1, 1943 while he fought at Stalingrad. Together with Praskovia Gulchieva, he adopted Svetlana (Apr 29, 1943 - Oct 20, 2011), who shared his exact birthday (April 29).
 0 @N0015@ NOTE Born May 22, 1903 in Amirjan (Əmircan), Baku (previously estimated as 1906). Studied law and served as a judge/jurist in Khizi (Xızı), where he married Kursum (Gülsüm) Kerimova, and later in Baku.
 1 CONT Drafted into the Red Army in 1941 (Crimean Front) during WWII; captured in 1943 and worked as an archivist/journalist for the "Azərbaycan" newspaper in Berlin (1943-1945).
 1 CONT Held in an Allied POW camp in Naples, Italy (1945); rescued from forced Soviet repatriation by King Farouk of Egypt (staying in Egypt 1946-1948/1949), where he managed the royal agricultural estate near Cairo.
@@ -6958,9 +6966,10 @@
 0 @N0023@ NOTE Resident of the ancient Absheron settlement of Amirjan (Baku Uyezd, Baku Governorate), married to Sona and father of Aligeidar Suleimanov (Ali Haydar Aras, 1903-1967).
 1 CONT In the 1886 Family Lists of Amirjan village (ARDTA Fond 43, Baku Treasury Chamber), the household is recorded under Ahmed's father Suleyman.
 1 CONT The birth of his son Aligeidar on May 22, 1903 is registered in Part I (Births) of the 1903 Amirjan Mosque Metric Book (ARDTA Fond 290, Transcaucasian Shia Spiritual Board).
-0 @N0024@ NOTE Patriarch of the Bagirov family in the historic Absheron petroleum center of Surakhani (Baku Uyezd, Baku Governorate).
+0 @N0024@ NOTE Patriarch of the Bagirov family in the historic Absheron petroleum center of Surakhani (Baku Uyezd, Baku Governorate; adjacent to Amirjan).
 1 CONT Father of at least 6 children in Surakhani: Ibragim (father of Kamil Bagirov), Yousif, Bagir (named after ancestral patronymic Bagir), Sona, Hadija, and an unnamed son.
-1 CONT His household is recorded in the 1886 Family Lists of Surakhani village (ARDTA Fond 43, Baku Treasury Chamber), and civil status records are held in the Surakhani Mosque Metric Books under the Transcaucasian Shia Spiritual Board (ARDTA Fond 290).
+1 CONT Historical Context: Born c. 1876 during the Absheron oil boom following the 1872 abolition of the imperial oil monopoly, the 1874 founding of the Baku Oil Society, and the 1880 opening of the Baku-Sabunchi-Surakhani railway. In the 1886 Imperial Census (ed. N. K. Seidlitz, Tiflis, 1893), indigenous Surakhani residents were historically Absheron Tat-speaking Shia Muslims (locally self-identifying as Pars) alongside Azerbaijani residents. From 1932 to 1990 Surakhani was administratively Ordzhonikidze District of Baku (Ordzhonikidze RVK for WWII records).
+1 CONT Archival Sources: His household is traceable in the 1886 Family Lists / oilfield settlement registers of Surakhani (ARDTA Fond 43, Baku Treasury Chamber), and pre-1920 Shia civil status records are held in ARDTA Fond 290 (Surakhani parish and adjacent Amirjan/Balakhani/Sabunchi mosques).
 0 @N0025@ NOTE Maternal ancestor from Surakhani / Absheron, father of Shirin Bagirova (who married Ibragim Bagirov) and grandfather of Kamil Bagirov (1939-2005). Pre-1920 records are held in the Absheron mosque metric books (ARDTA Fond 290).
 0 @N0026@ NOTE Patriarch of the Suleimanov family of Amirjan (Baku Uyezd, Baku Governorate). Born circa 1845.
 1 CONT Recorded as head of household in the 1886 Family Lists of Amirjan village (ARDTA Fond 43, Baku Treasury Chamber), where he was approximately 41 years old.
@@ -6981,7 +6990,8 @@
 1 CONT His patronymic is preserved in Agakerim's traditional family designation "Aghakerim Kerimov Myursel" (Ağakərim Mürsəl oğlu / Агакерим Мюрсал оглы).
 1 CONT Civil and household records are preserved in the Baku City Shia Mosque Metric Books (ARDTA Fond 290) and the Baku Treasury Chamber census registers (ARDTA Fond 43 and Fond 50).
 0 @N0031@ NOTE Patriarch of the Bagirov lineage in Surakhani (Baku Uyezd, Baku Governorate). Born circa 1848.
-1 CONT Recorded as head of household in the 1886 Family Lists of Surakhani village (ARDTA Fond 43, Baku Treasury Chamber), where he was approximately 38 years old.
+1 CONT Historical Context: Lived through the birth of the modern Absheron oil industry in Surakhani, including V. Kokorev and P. Gubonin's 1857-1859 kerosene refinery near Ateshgah (visited by D. Mendeleev in 1863) and the 1880 Baku-Surakhani railway.
+1 CONT Archival Source: Recorded as head of household in the 1886 Family Lists / industrial settlement registers of Surakhani (ARDTA Fond 43, Baku Treasury Chamber), where he was approximately 38 years old.
 1 CONT Father of Mehti Bagirov (b. c. 1876, @I6000000007514952319@) and great-grandfather of Kamil Bagirov (@I6000000003244534928@, 1939-2005).
 1 CONT In accordance with Absheron naming customs, his grandson Bagir Bagirov (@I6000000004371641630@) was named in his honor.
 0 @N0032@ NOTE Matriarch of the Bagirov family in Surakhani (Baku Uyezd, Baku Governorate).
@@ -6991,8 +7001,8 @@
 1 CONT Wife of Baba (@I0067@).
 0 @N0034@ NOTE Biological father of Samiye Kaplan (@I0104@). Seasonal agricultural and olive worker in Gemiç (Gemlik, Bursa, Turkey).
 0 @N0035@ NOTE Senior administrator and prominent household figure at Princess Emine Tevhide's Mermer Köşk in Istanbul. Maternal aunt of Nazik Belin (@I6000000003692965187@); arranged the introduction and marriage of Nazik Belin to Ali Haydar Aras (Aligeidar Suleimanov, @I6000000003244799397@) in Istanbul in 1951.
-0 @N0036@ NOTE Patriarch of the Gulcheev (Гулчетæ) family in Chikola (historically Volno-Magometanskoye), Irafsky District, North Ossetia. Father of Hadjiismail Gulcheev (@I6000000003244679659@), Hagjimurad Gulchiev (@I6000000004371293686@), Lisa Gulchieva (@I6000000007514876787@), and Rosa Gulchieva (@I6000000007515168201@).
-1 CONT Household recorded in the 1886 Family Lists of Volno-Magometanskoye (Chikola), Vladikavkaz Okrug, Terek Oblast.
+0 @N0036@ NOTE Patriarch of the Gulcheev (Гулчетæ) family in Chikola (founded 1852 as Volno-Magometanskoye), Irafsky District, North Ossetia. Father of Hadjiismail Gulcheev (@I6000000003244679659@), Hagjimurad Gulchiev (@I6000000004371293686@), Lisa Gulchieva (@I6000000007514876787@), and Rosa Gulchieva (@I6000000007515168201@).
+1 CONT Published Primary Source: Household recorded in the 1886 Family Lists of Volno-Magometanskoye (Chikola), 3rd Section of Vladikavkaz Okrug, Terek Oblast (TsGA RSO-Alania, Fond 30), published in print in "Архивный фонд Осетии. Посемейные списки населенных пунктов Владикавказского округа Терской области на 1886 год. Том 9" (Vladikavkaz: ИПП "Веста", 2023, 318 pp.).
 0 @N0037@ NOTE Fəxrəddin Nəcməddin oğlu Kərimov — prominent Azerbaijani oil-and-gas mining engineer-geologist and geoecologist.
 1 CONT Born August 14, 1951 in Khizi village (Xızı), eldest son of WWII veteran Nəcməddin (Negmatin) Kerimov (@I6000000003253364983@). Before turning one, his family moved permanently to Amirjan, Baku, where he attended Secondary Schools #97 and #226 (1958-1968).
 1 CONT Graduated from the Azerbaijan Institute of Oil and Chemistry (now ASOIU), Faculty of Geological Exploration (1969-1975) as a Mining Engineer-Geologist; also earned a management certificate from the University of Lancashire (London, 1997).
@@ -7001,4 +7011,7 @@
 1 CONT Author of ~40 scientific papers, 17 patented inventions (including domestic gas-lift inhibitors P950026 and P960007), and 45 rationalization proposals.
 1 CONT Honors: VDNKh Silver Medal (Moscow, 1982), SOCAR Certificate of Honor (1999), "Tərəqqi" (Progress) Medal by Presidential Decree (2013), and "EcoWorld" (Эко Мир) 1st-Degree Diploma & Honorary Badge (Russian Academy of Natural Sciences, 2017).
 1 CONT Source: Prof. Vaqif Qurbanov, "Müdrikliyin zirvə yolunun ömür çalarları", İki Sahil (August 5, 2021).
+0 @N0038@ NOTE Born April 29, 1943 in Ukraine during World War II; passed away October 20, 2011.
+1 CONT Adoption & Wartime Evacuation: According to family history, Svetlana was born in Ukraine (birth surname probably Perebeynos / Perebeynose — Russian: Перебейнос, Ukrainian: Перебийніс, a traditional Ukrainian surname) and arrived in Baku by train as a toddler during WWII evacuation/orphan relocation (pursuant to Soviet wartime child-placement decrees, including SNK USSR Decree of January 23, 1942, when Azerbaijan SSR served as a major reception center for Ukrainian evacuees and children's homes). She was adopted by Hadjiismail Gulcheev (@I6000000003244679659@) and Praskovia Gulchieva (@I6000000003244729420@) and later married Kamil Bagirov (@I6000000003244534928@).
+1 CONT Archival Leads: Wartime child evacuation and orphanage placement records in Baku are held in the State Archive of the Republic of Azerbaijan (Baku evacuation & Narkompros/OBNORO orphanage lists), GARF (Moscow, Fond R-6894, Council on Evacuation), and the Russian Red Cross Central Tracing Bureau.
 0 TRLR

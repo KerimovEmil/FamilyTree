@@ -207,11 +207,24 @@ An authentic, vivid oral tradition preserved within the family recounts the dram
 
 
 
-* **Spouse:** **Praskovia Gulchieva** (`@I6000000003244729420@`) | **Daughter:** **Svetlana Bagirova** (`@I6000000003244727174@`, 1949–2011)
+* **Spouse:** **Praskovia Gulchieva** (`@I6000000003244729420@`) | **Adopted Daughter:** **Svetlana Bagirova (née Perebeynos / Perebeynose)** (`@I6000000003244727174@`, Apr 29, 1943 – Oct 20, 2011; born in Ukraine during WWII, arrived in Baku by train as a toddler; shares the exact birthday April 29 with Hadjiismail)
 
 
 
 * **Siblings:** **Hagjimurad Gulchiev** (`@I6000000004371293686@`), **Lisa Gulchieva** (`@I6000000007514876787@`), **Rosa Gulchieva** (`@I6000000007515168201@`)
+
+* **Parents:** **`___ Gulcheev`** (`@I0121@`, b. abt 1875, Chikola) & **`___ /___/`** (`@I0122@`, b. abt 1880, Chikola)
+
+### Historical Context: Chikola (*Volno-Magometanskoye*) & the Gulcheev (*Гулчетæ*) Clan
+
+* **Clan Identity & 1852 Settlement Founding:** **Гулчетæ** (*Гульчеевы / Гульчиевы*) is a traditional Digor-Ossetian surname recorded in the *Unified State Register of Ossetian Family Names* (*Единый государственный реестр осетинских фамильных имен*) and 19th-century Digoria censuses. **Chikola** (Digor: *Цыкола*) was founded on the plain in **1852** as **Volno-Magometanskoye** (*Вольно-Магометанское*, later *Magometanovskoye*; renamed *Chikola* in 1922–1934) by Sunni Muslim Digor-Ossetian families resettling from the mountain gorges of Digoria.
+* **January 1906 Punitive Expedition (Three Months Before Hadjiismail's Birth):** On **January 26 (O.S.) 1906**, during the 1905–1907 Russian Revolution, a Tsarist punitive detachment under **Colonel Vladimir Platonovich Lyakhov** shelled Volno-Magometanskoye with artillery canister shot (*картечь*) to suppress peasant unrest against local landowners. Villagers were killed and wounded, roughly **100 residents were arrested as hostages**, and a **60,000-ruble indemnity** was levied on the settlement — just three months before Hadjiismail was born on April 29, 1906.
+* **WWII Occupation & Liberation of Chikola (Nov 1942 – Jan 1, 1943):** During the Battle of the Caucasus, Axis forces occupied Irafsky District and Chikola in **November 1942**; the village was liberated by the Red Army on **January 1, 1943**, while Hadjiismail was fighting on the Stalingrad front.
+* **Published Primary Source — 1886 Family Lists (Volume 9, TsGA RSO–Alania Fond 30):** The 1886 Family List containing Hadjiismail's father (`@I0121@`, age ~11 in 1886) and grandfather in *селение Магометанское (Чикола)* has been published in print: ***Архивный фонд Осетии. Посемейные списки населенных пунктов Владикавказского округа Терской области на 1886 год. Том 9*** (Vladikavkaz: ИПП «Веста», 2023 [presented early 2024], 318 pp.; comp. L. R. Lennik / Gatsoeva et al.; Archival Service of RSO–Alania & **TsGA RSO–Alania, Fond 30** — *Владикавказское окружное полицейское управление*). Ready-to-send archival request templates for `tsgarso-a@yandex.ru` are available in [`docs/TSGA_RSO_ALANIA_REQUEST_EMAIL.md`](TSGA_RSO_ALANIA_REQUEST_EMAIL.md).
+* **Documented Early 20th-Century Gulcheev Kinsmen (Candidate Collateral Relatives — Pending 1886 Verification):**
+  * **North American Labor Emigration (1908–1914):** Scholarly migration studies by **I. T. Marzoev & N. O. Malkarova** (SOIGSI, *soigsi.com*) document **Хаджи-Омар (Хаджумар) Бимболатович Гульчеев** (b. ~1885, Karazhaevo/Chikola, emigrated to Canada 1909/1912 — sharing the `Хаджи-` Digor naming pattern with Hadjiismail and Hagjimurad), alongside **Данел Гульчеев** and **Дрис Гульчеев**.
+  * **1930–1937 Political Repressions (*Book of Memory of RSO–Alania* / *Bessmertny Barak*):** **Габул Данилович Гульчиев** (b. 1912, **Chikola**; sentenced Dec 7, 1937 by NKVD Troika of SOASSR to 10 yrs ITL), **К. Д. Гульчиев** (**Chikola**, 1937), plus Digora kinsmen **Данил Кубадиевич** (b. 1885; 1930, 10 yrs ITL) and **Иван Кубадиевич** (b. 1884; 1930, executed).
+  * **WWII Veterans:** **Петр Григорьевич Гульчеев** (Sr. Lt., Digora, 44th RD, Order of the Patriotic War 1st Class — `1418museum.ru`), **Афаил Андреевич Гульчеев** (1907–1978, Lt. Col., AA Artillery — `moypolk.ru`), **Александр Догаевич Гульчеев** (37th Army Voentorg — `pamyat-naroda.ru`).
 
 
 
@@ -227,7 +240,7 @@ Examination of his uniform portrait ([`images/people/Hadjiismail_Gulcheev.jpg`](
 
 
 
-1. **Rank & Unit:** **Senior Lieutenant (`Старший лейтенант`)** (two longitudinal stripes with three stars on shoulder boards), **261st Guards Rifle Regiment** (*261-й гвардейский стрелковый полк*).
+1. **Rank & Unit:** **Senior Lieutenant (`Старший лейтенант`)**, **261st Guards Rifle Regiment** (*261-й гвардейский стрелковый полк*).
 
 
 
@@ -251,7 +264,8 @@ Examination of his uniform portrait ([`images/people/Hadjiismail_Gulcheev.jpg`](
 
 
 
-   * **Soviet Guards Badge (`Гвардия`)** — confirming his unit held Guards status (the 261st Guards Rifle Regiment of the 87th Guards Rifle Division, formed from the 300th Rifle Division after Stalingrad, or adjacent Guards formations on the Stalingrad–Warsaw–Berlin axis).
+   * **Soviet Guards Badge (`Гвардия`)** — confirming his unit held Guards status.
+   * **Combat Path Verification Note:** The **261st Guards Rifle Regiment** (*87th Guards Rifle Division*, formed April 16, 1943 from the 1051st Rifle Regiment / 300th Rifle Division after **Stalingrad**) fought in the Donbass (1943), Crimea / Perekop & Sevastopol (1944), Lithuania, and **East Prussia (Assault on Königsberg, April 1945)** — not Warsaw or Berlin (1st Belorussian Front). Because Hadjiismail wears a **Combat Wound Stripe**, he was likely **reassigned from hospital to a 1st Belorussian Front unit** for the 1945 Warsaw–Berlin offensive, or one of the ribbons in the black-and-white portrait may be *For the Capture of Königsberg*; his TsAMO award cards (*наградные листы*) on `pamyat-naroda.ru` will settle this definitively.
 
 
 
@@ -292,6 +306,16 @@ Because Digor-Ossetian Muslim names beginning with `Хаджи-` (*Hadjiismail* 
 
 
 * **1985 Jubilee Card Index (`Юбилейная картотека`):** Because he lived until 1987, he was eligible for the April 6, 1985 Jubilee Order of the Patriotic War (40th Anniversary of Victory), which records exact birth place and award certificate number.
+
+### Adopted Daughter: Svetlana Bagirova (née Perebeynos / Perebeynose, 1943–2011)
+
+* **GEDCOM ID:** `@I6000000003244727174@` ([Profile Page](../ppl/bagirova/svetlana_33ceff0b.html)) | **Portrait:** [`images/people/Svetlana_Bagirova.jpg`](../images/people/Svetlana_Bagirova.jpg)
+* **Vital Dates:** Born **April 29, 1943** in **Ukraine**; died **October 20, 2011**.
+* **Birth Surname & Adoption:** Family history records that Svetlana was born in Ukraine during World War II — with birth surname probably **Perebeynos / Perebeynose** (Russian: *Перебейнос*, Ukrainian: *Перебийніс*, a traditional Ukrainian Cossack surname) — and arrived in **Baku by train as a toddler** during wartime evacuation/orphan relocation. She was adopted by **Hadjiismail Gulcheev** and **Praskovia Gulchieva**, and later married **Kamil Bagirov** (`@I6000000003244534928@`).
+* **WWII Historical Context & Archival Leads:** During WWII, Azerbaijan SSR and Baku served as major rear reception centers for evacuated populations and children's homes from the Ukrainian SSR, with orphaned and displaced children placed under the **SNK USSR Decree of January 23, 1942** (*«Об устройстве детей, оставшихся без родителей»*). Potential archival records for evacuated/adopted Ukrainian children in Baku include:
+  * **State Archive of the Republic of Azerbaijan (Baku):** Evacuation point (*эвакопункт*) arrival lists and Baku Department of Public Education (*ОБНОРО*) children's home/adoption registries (1943–1946).
+  * **State Archive of the Russian Federation (GARF, Moscow):** **Fond R-6894** (*Совет по эвакуации при СНК СССР* — Council on Evacuation).
+  * **Russian Red Cross — Central Tracing Bureau:** WWII evacuation card indexes (*картотеки эвакуированных*).
 
 
 
@@ -596,11 +620,17 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 
 
-* **Historical Geography:** Lived in **Surakhani (*Suraxanı*)**, Baku Uyezd. Surakhani was the historic hub of the Absheron oil industry surrounding the ancient Ateshgah temple. The indigenous population was composed of ancient Absheron farming and oilfield worker families.
+* **Historical Geography & Ethnography:** Lived in **Surakhani (*Suraxanı*)**, Baku Uyezd — directly adjacent to **Amirjan (*Əmircan*)**, ancestral village of the paternal Suleimanov line (today Amirjan is administratively part of Surakhani District). Surakhani was the historic hub of the Absheron oil industry surrounding the ancient Ateshgah temple. According to the **1886 Imperial Census** (*Свод статистических данных о населении Закавказского края, извлеченных из посемейных списков 1886 г.*, Tiflis, 1893, ed. N. K. Seidlitz), Surakhani's indigenous population was historically **Absheron Tat-speaking Shia Muslims** (locally self-identifying as *Pars* / `парсы`) alongside Azerbaijani residents (frequently classified as *"Tatars"* or *"Tats"* in imperial tables).
 
+* **19th-Century Oil Boom Timeline (Bagir & Mehti Bagirov's Lifetimes):**
+  * **1857–1859** (Bagir age ~10): Russian entrepreneurs **Vasily Kokorev** and **Pyotr Gubonin** (*Trans-Caspian Trading Partnership*) built the world's first kerosene/photogen refinery in Surakhani near Ateshgah, fueled by natural gas; chemist **Dmitri Mendeleev** visited in **1863**.
+  * **1872–1874** (just before Mehti's birth ~1876): Abolition of the imperial *otkup* oil monopoly (1872) and founding of the **Baku Oil Society** (1874).
+  * **1878–1880** (Mehti's childhood): First pipelines from Surakhani to the Zikh pier (1878–1879) and opening of the **Baku–Sabunchi–Surakhani railway (1880)**.
+  * **1932–1990 (Soviet Administrative Name):** Surakhani was administratively **Ordzhonikidze District (*Орджоникидзевский район*)** of Baku — critical when searching WWII conscription records (**Ordzhonikidze RVK**) for Ibragim, Yousif, and Bagir Mehti oglu Bagirov.
 
+* **1886 Family Lists (ARDTA Fond 43) — Archival Caveat:** Mehti Bagirov was born c. 1870–1885. In the 1886 Family Lists of Surakhani (*село Сураханы Бакинского уезда*), his father **Bagir Bagirov (`@I0113@` / *Bağır Bağırov*)** is recorded as head of household (*tüstü başçısı*), with Mehti listed as son. Because Surakhani and Balakhani were rapidly industrializing oilfield settlements (*промысловые места*) by 1886, ARDTA Fond 43 inquiries should check **both** rural village family lists and Baku Uyezd industrial/oilfield settlement registers.
 
-* **1886 Family Lists (ARDTA Fond 43):** Mehti Bagirov was born c. 1870–1885. In the 1886 Family Lists of Surakhani village (*село Сураханы Бакинского уезда*), his father **Bagir Bagirov (`@I0113@` / *Bağır Bağırov*)** is recorded as head of household (*tüstü başçısı*), with Mehti listed as son.
+* **Pre-1920 Mosque Metric Books (ARDTA Fond 290):** Because Surakhani's modern mosques (e.g., Heydar Mosque in Yeni Surakhani) were built after the 1990s, pre-1920 Shia vital records should be requested under **Surakhani village parish (`Сураханское сельское общество`)** and, if absent for a given year, cross-checked against neighboring historic **Amirjan**, **Balakhani**, and **Sabunchi** Shia parish metric books.
 
 
 
@@ -1018,7 +1048,7 @@ Because Russian imperial clerks, Soviet ZAGS registrars, Arabic-script Islamic m
 
 
 
-*Ready-to-send archival request email templates in Azerbaijani, Russian, and English are available in [`docs/ARDTA_ARCHIVAL_REQUEST_EMAIL.md`](ARDTA_ARCHIVAL_REQUEST_EMAIL.md).*
+*Ready-to-send archival request email templates are available for Azerbaijan ([`docs/ARDTA_ARCHIVAL_REQUEST_EMAIL.md`](ARDTA_ARCHIVAL_REQUEST_EMAIL.md)) and North Ossetia ([`docs/TSGA_RSO_ALANIA_REQUEST_EMAIL.md`](TSGA_RSO_ALANIA_REQUEST_EMAIL.md)).*
 
 
 
