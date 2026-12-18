@@ -58,7 +58,7 @@ This document preserves verified historical, biographical, and archival research
 
 
 
-Aligeidar Suleimanov's life is the subject of the 340-page biographical novel ***"Yaman Ayrılık"*** (*"Yaman ayrılıq"*, Filiz Kitabevi, 2017) written by his adopted daughter in Turkey/Germany, **Samiye Kaplan** (`@I0104@`). Every family member in `family_tree.ged` matches the published biography and historical articles:
+Aligeidar Suleimanov's life is the subject of the 339-page biographical novel ***"Yaman Ayrılık"*** (*"Yaman ayrılıq"*, Filiz Kitabevi, 2017, ISBN `9789753684774`; Zengin Yayıncılık edition, ISBN `978-6052315-24-8`) written by his adopted daughter in Turkey/Germany, **Samiye Kaplan** (`@I0104@`), and is independently profiled in historian **Dilgam Ahmadov**'s 2025 peer-reviewed *Asia Minor Studies* paper (pp. 93–94). Every family member in `family_tree.ged` matches the published biography and historical articles:
 
 
 
@@ -114,7 +114,7 @@ Aligeidar Suleimanov's life is the subject of the 340-page biographical novel **
 
 
 
-4. **1948–1967 (Turkey as "Ali Haydar Aras"):** Emigrated to Turkey in 1948 under a special Turkish Grand National Assembly (TBMM) naturalization decree, adopting the surname **Aras**. He stayed at Princess Emine's *Mermer Köşk* in Istanbul, married **Nazik Belin** in 1951, and managed agricultural estates in Halkalı (*Ada Çiftliği*), Sarıyer (*Bozkurt Tavuk Çiftliği*), **Gemiç village in Gemlik (Bursa)**, and General Şükrü Pasha's **Tuzla Çiftliği**.
+4. **1948/1949–1967 (Turkey as "Ali Haydar Aras"):** Emigrated to Turkey under a special Turkish Grand National Assembly (TBMM) naturalization decree, adopting the surname **Aras**. *(Date note: family/press accounts state 1948, whereas Dilgam Ahmadov's 2025 Asia Minor Studies paper cites **November 8, 1949** — warranting verification against Turkish immigration / İskân Umum Müdürlüğü records.)* In Istanbul, he lived in **Aksaray** and later **Bakırköy**, stayed at Princess Emine's *Mermer Köşk*, married **Nazik Belin** in 1951, and managed agricultural and poultry estates in Halkalı (*Ada Çiftliği*), Sarıyer (*Bozkurt Tavuk Çiftliği*), **Gemiç village in Gemlik (Bursa)**, and General Şükrü Pasha's **Tuzla Çiftliği**. On **September 1, 1952**, Prof. Dr. **Ahmet Caferoğlu** (President of the *Azeri Kardeşleri Yardımlaşma Cemiyeti*) wrote to Turkish MP **Enver Atakan** praising Haydar Aras's character and recommending his expertise in animal husbandry.
 
 
 
@@ -154,23 +154,20 @@ An authentic, vivid oral tradition preserved within the family recounts the dram
 
 
 
-### Published Sources
+### Published Sources & Primary Archival Citations
 
+* **Peer-Reviewed Academic Paper:** Dilgam Ahmadov (Istanbul University), *"II. Dünya Savaşından Sonra İtalya’dan Mısır’a Götürülen Türk Mülteciler"* (*Turkish Refugees Taken From Italy to Egypt After World War II*), ***Asia Minor Studies***, Vol. 13, Issue 2 (July 28, 2025), pp. 78–101 (**Haydar Aras / Ali Haydar Süleymanov biography on pp. 93–94**) — [DergiPark Article](https://dergipark.org.tr/en/pub/asm/article/1688456) | [Full PDF](https://dergipark.org.tr/en/download/article-file/4825182)
 
+* **Primary Archival Letter (1 September 1952):** Letter from **Prof. Dr. Ahmet Caferoğlu** (President of *Azeri Kardeşleri Yardımlaşma Cemiyeti*) to Turkish Parliamentarian (**Milletvekili**) **Enver Atakan**, dated **1 September 1952**, praising Haydar Aras's character and professional expertise in animal husbandry.
+  * **Archive Call Number (cited in Ahmadov 2025, fn. 61, p. 94):** **Azerbaijan Republic State Archive of Literature and Art** (*Azərbaycan Respublikası Dövlət Ədəbiyyat və İncəsənət Arxivi* — **ARDƏİA**), **Fond 783, Siyahı (Opis) 1, Saxlama vahidi (File) 41, page 4**.
 
 * Dilqəm Əhməd, *"Misir kralının xilas etdiyi azərbaycanlı: Süleymanovun təsirli həyat hekayəsi"* — [Teleqraf.az (Feb 21, 2020)](https://teleqraf.az/news/toplum/238604.html) / [Aqreqator.az](https://aqreqator.az/az/medeniyyet/3463907)
 
-
-
 * Metin Es, *"Alihaydar Süleymanov’un hayatını yazdı"* — [Hürriyet (Jan 30, 2018)](https://www.hurriyet.com.tr/dunya/alihaydar-suleymanovun-hayatini-yazdi-40725936)
-
-
 
 * Reyhan Çorum, *"Samiye Kaplan & Ali Haydar Aras (Süleymanov)"* — [Yeni Gemlik Gazetesi](https://yenigemlik.com/samiye-kaplan/)
 
-
-
-* Samiye Kaplan, *Yaman Ayrılık*, Filiz Kitabevi (2017) / Zengin Yayıncılık, 340 pp.
+* Samiye Kaplan, *Yaman Ayrılık*, Filiz Kitabevi (Istanbul, 2017, 339 pp., ISBN `9789753684774`) / [Zengin Yayıncılık edition](https://www.zenginyayincilik.com.tr/urun/yaman-ayrilik/) (ISBN `978-6052315-24-8`).
 
 
 
