@@ -474,7 +474,7 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 
 
-* **1886 Family Lists (ARDTA Fond 43):** Halig Kerimov was born in 1880, meaning he was approximately **6 years old** when the 1886 Family Lists were compiled. He is registered as a young boy in the household of his father, the ancestral patriarch **Kerim Kerimov (`@I0110@` / *Керим Керим-оглы* / *Kərim Kərim oğlu*)**, in the village list of **село Хизы, Кубинский уезд**. Finding this entry identifies the great-grandfather and grandfather generations of Kursum Kerimova and Negmatin Kerimov.
+* **1886 Family Lists (ARDTA Fond 43):** Halig Kerimov was born in 1880, meaning he was approximately **6 years old** when the 1886 Family Lists were compiled. He is registered as a young boy in the household of his father, the ancestral patriarch **Kerim Kerimov (`@I0110@` / *Керим Керим-оглы* / *Kərim Kərim oğlu*)**, in the village list of **село Хизы, Кубинский уезд**. Finding this entry identifies the great-grandfather and grandfather generations of Kursum Kerimova and Negmatin Kerimov, and provides the patronymic needed to link directly into the published **1831 Quba Province Cameral Description** (see [Phase 2](#phase-2-pre-1886-imperial-revisions-1831-1849-1863-1873--fond-43--fond-24) below).
 
 
 
@@ -498,7 +498,7 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 
 
-    2. **Negmatin (Nəcməddin, b. ~1928, `@I6000000003253364983@`)**
+    2. **Negmatin (Nəcməddin, `@I6000000003253364983@`)** — conscripted from Amirjan in 1941; WWII veteran (Azerbaijani National Division, 1942–1945); father of **Fahradin Kerimov** (b. Aug 14, 1951)
 
 
 
@@ -534,7 +534,9 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 
 
-  * When Aligeidar was transferred back to Baku, to ease the financial burden of raising 7 children on Halig and ensure young Negmatin received the finest education, Aligeidar brought 3-year-old Negmatin to Baku and raised him in his own home.
+  * When Aligeidar was transferred back to Baku, to ease the financial burden of raising 7 children on Halig and ensure young Negmatin received the finest education, Aligeidar brought young Negmatin to Baku/Amirjan and raised him in his own home.
+
+  * **Negmatin (Nəcməddin) Kerimov (`@I6000000003253364983@`) & Fahradin Kerimov (`@I6000000004691603034@`, b. Aug 14, 1951):** Published biographical records (*İki Sahil*, Aug 5, 2021, by Prof. Vaqif Qurbanov) document that Nəcməddin moved from Khizi to Amirjan in the 1930s, was conscripted from Amirjan in 1941 and fought in the **Azerbaijani National Division (1942–1945)**, worked on post-war reconstruction in **Leningrad (1945–1950)**, and returned briefly to Khizi in 1950 where his eldest son **Fəxrəddin Nəcməddin oğlu Kərimov** (`images/people/Fahradin_Kerimov.jpg`) was born on **August 14, 1951** before the family relocated permanently back to Amirjan. Fəxrəddin graduated from the Azerbaijan Institute of Oil and Chemistry (1969–1975) as a Mining Engineer-Geologist, spent over 50 years in Azerbaijan's oil and gas sector (*Suraxanıneft*, *Qum adası NQÇİ*, *Azneft*, *Dənizneftqazlayihə*, and SOCAR Ecology Dept.), and since 2016 has headed the **Department of Geoecological Problems of the Oil and Gas Industry** at the **Oil and Gas Institute** (author of ~40 papers, 17 patents, VDNKh Silver Medal 1982, **"Tərəqqi" Medal** 2013, and **EcoWorld** 1st-Degree Diploma 2017).
 
 
 
@@ -807,13 +809,35 @@ The 1886 Family Lists (*Посемейные списки 1886 г.*) are the sin
 
 
 
-### Phase 2: Pre-1886 Imperial Revisions (1831, 1849, 1863, 1873 — Fond 43)
+### Phase 2: Pre-1886 Imperial Revisions (1831, 1849, 1863, 1873 — Fond 43 & Fond 24)
 
 Once the grandfather/great-grandfather patronymic is confirmed in the 1886 lists:
 
 * **The 10th Revision of 1863/1873:** Trace **Kerim Kerimov** (then ~13 years old), **Suleiman Suleimanov** (then ~18 years old), and **Bagir Bagirov** (then ~15 years old) living under their fathers' households.
 
 * **The 1849 & 1831 Camera Descriptions (*Камеральные описания*):** Extend the lineage two further generations into the late 18th century (c. 1770–1800), connecting the family to the era of the autonomous Baku and Quba Khanates prior to full Russian administrative consolidation.
+
+#### Published Primary Source (Khizi Line): *Quba əyalətinin kameral təsviri* (1831 / pub. 2008)
+
+The 1831 cameral survey of Quba Province — which includes **Khizi** under **V. Bərmək mahalı** (Barmak Mahal) — has already been translated from the Russian archival original (**ARDTA Fond 24, iş 343–345**, compiled by Collegiate Registrar Khotyanovsky) and published in full:
+
+* **Publication:** Tofiq Mustafazadə (trans., intro., notes), *Quba əyalətinin kameral təsviri (1831-ci ildə kollec reqistratoru Xotyanovski tərəfindən tərtib edilmişdir)*, Baku: "Sabah", 2008, 752 pp.
+* **Online Full Scan & OCR Text:** [Internet Archive — *Quba əyalətinin kameral təsviri. 1831–ci il (2008)*](https://archive.org/details/quba-yaltinin-kameral-tsviri.-1831-ci-il-2008) (also cataloged at Azerbaijan's Presidential Library, `preslib.az`).
+* **Scope for Family Tree:** Directly covers the **Khizi Kerimov line** (`Kerim Kerimov` `@I0110@` → `Halig Kerimov`, b. ~1880). Does **not** cover Amirjan (Suleimanov), Surakhani (Bagirov/Baba), or Baku City (Baku Province), nor Chikola (North Ossetia).
+* **Khizi Settlements Enumerated in 1831 (V. Bərmək mahalı):**
+  * **20. Xızı kəndi — xəzinəyə məxsus** (pp. **430–433**, archival folios v. 158a–169): 79 households, 256 Shia males.
+  * **24. Sayad Xızı kəndi — xəzinəyə məxsus** (pp. **438–441**, archival folios v. 179a–193): 104 households, 299 Shia males.
+* **Linking Status:** Because there is a ~49-year gap between 1831 and Halig Kerimov's birth (~1880), and Kerim's (`@I0110@`) patronymic and exact birth year are not yet confirmed, no single 1831 household can be proven as the direct ancestor yet. Once the **1886 Khizi Family List (ARDTA Fond 43)** supplies Kerim's exact age and patronymic (*Kərim [Father]-oğlu*), cross-reference it against the candidate households below:
+
+| Village & Page | Household # | 1831 Head of Household & Relevant Members (Age in 1831) | Genealogical Notes |
+| :--- | :--- | :--- | :--- |
+| **20. Xızı kəndi** (p. 430) | #5 | *Məhəmməd Rəsul oğlu* (60) — sons: *Əsgər* (15), *Rəsul* (10), ***Kərim*** (~8), *Ələkbər* (6) | *Kərim* born c. 1823 (age digit garbled in OCR between 10 and 6; verify on scanned p. 430). |
+| **20. Xızı kəndi** (p. 431) | #28 | *Molla Nəzərəli Cəlil oğlu* (40) — son: ***Əbdülkərim*** (1) | *Əbdülkərim* born c. 1830. |
+| **20. Xızı kəndi** (p. 432) | #51 | *Əhməd Feyzi oğlu* (40) — sons: ***Kərim*** (8), *Məhəmməd* (5) | *Kərim* born c. 1823. |
+| **24. Sayad Xızı kəndi** (p. 438) | #2 | *Murtuzaqulu Nurməhəmməd oğlu* (40) — son: ***Kərim*** (10) | *Kərim* born c. 1821. |
+| **24. Sayad Xızı kəndi** (p. 439) | #26 | *Əliməhəmməd **Hacı Kərim** oğlu* (40) — son: *Həsən* (3) | Father *Hacı Kərim* (earlier generation). |
+| **24. Sayad Xızı kəndi** (p. 440) | #55 | ***Mirzə** Yusif oğlu* (60) — son: *Məhəmməd* (~30); grandsons: ***Kərim** Məhəmməd oğlu* (8), *Hüseyn* (6), ***Xalıqverdi** Yusif oğlu* (5 mos.) | Notable naming cluster (*Mirzə*, *Kərim*, *Xalıqverdi*) alongside the tree's *Halig/Xaliq* and *Mirzakerim*; requires 1886 confirmation. |
+| **24. Sayad Xızı kəndi** (p. 441) | #95 | *Fətəli Ramazan oğlu* (60) — sons: ***Kərim*** (18), ***Məhəmmədkərim*** (12), *Aslan* (8) | Tax-exempt *rəncbər* household; *Kərim* born c. 1813. |
 
 
 

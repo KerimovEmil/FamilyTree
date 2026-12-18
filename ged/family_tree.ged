@@ -4395,19 +4395,21 @@
 1 NAME Fahradin /Kerimov/
 2 GIVN Fahradin
 2 SURN Kerimov
-1 NAME Fahradin /Kerimov/
-2 TYPE married
-2 GIVN Fahradin
-2 SURN Kerimov
+1 NAME Fəxrəddin Nəcməddin oğlu /Kərimov/
+2 TYPE aka
+2 NOTE Azerbaijani Latin
 1 SEX M
 1 BIRT
-2 DATE 1974
+2 DATE 14 AUG 1951
+2 PLAC Khizi, Azerbaijan
+1 OCCU Mining Engineer-Geologist; Head of Department of Geoecological Problems, Oil and Gas Institute
 1 FAMC @F6000000004691603038@
 2 PEDI birth
 1 FAMS @F0091@
+1 NOTE @N0037@
 1 CHAN
-2 DATE 24 JUL 2022
-3 TIME 16:34:26
+2 DATE 18 DEC 2026
+3 TIME 17:02:00
 0 @I6000000004691606115@ INDI
 1 NAME Akif /Kerimov/
 2 GIVN Akif
@@ -6936,7 +6938,10 @@
 0 @N0016@ NOTE Courtship & Marriage: In Khizi, young judge Aligeidar Suleimanov arranged to drop a bucket of water from the second floor so she would look up, finally allowing him to see her face and fall in love. When her father Halig initially refused permission for the marriage, Aligeidar briefly held Halig in jail until Halig's relative went to Amirjan to investigate Aligeidar's background (by chance encountering Aligeidar's own uncle upon arrival).
 1 CONT Married Aligeidar and raised 5 children in Baku (Sonia, Maxura, Firangiz, Ahmad, Bahram). After Aligeidar went missing in WWII, she never remarried, reconnecting with him by letter via Maestro Niyazi in autumn 1966 before passing away in 1992.
 0 @N0017@ NOTE According to the family biography "Yaman Ayrılık", died tragically at a young age in Baku from a stray police bullet.
-0 @N0018@ NOTE At age 3, he was brought from Khizi to Baku and raised in the household of his elder sister Kursum and brother-in-law Aligeidar Suleimanov to help support his father Halig Kerimov's large family.
+0 @N0018@ NOTE Son of Halig Kerimov (@I6000000003253617049@) and Javahir Kerimova (@I6000000003253500332@) from Khizi.
+1 CONT Moved from Khizi to Amirjan (Baku) while very young in the 1930s due to family circumstances — raised in the household of his elder sister Kursum and brother-in-law Aligeidar Suleimanov to help support Halig Kerimov's large family.
+1 CONT Conscripted from Amirjan in 1941 during World War II and fought in heavy combat against German forces in the Azerbaijani National Division (1942-1945).
+1 CONT Sent to Leningrad (St. Petersburg) after the war for reconstruction work until 1950, when he returned to Azerbaijan and lived briefly in his native Khizi village, where his eldest son Fəxrəddin (Fahradin) was born on August 14, 1951. Before Fahradin turned one year old, the family permanently relocated back to Amirjan, Baku.
 0 @N0019@ NOTE Daughter of ___ Belin (@I0117@) and niece of Canan (@I0119@) at Princess Emine's Mermer Köşk in Istanbul; married Ali Haydar Aras (Aligeidar Suleimanov, @I6000000003244799397@) in 1951 in Istanbul and raised their adopted daughter Samiye Kaplan (@I0104@).
 0 @N0020@ NOTE Adopted daughter of Ali Haydar Aras (Aligeidar Suleimanov, @I6000000003244799397@) and Nazik Belin (@I6000000003692965187@) in Gemiç (Gemlik, Bursa); biological daughter of Mustafa Çakıcı (@I0116@). Author of the biographical novel "Yaman Ayrılık" (2017) chronicling her father's life and the 2007/2010 family reunion between Turkey, Germany, and Baku.
 0 @N0021@ NOTE Respected elder and homeowner in Khizi (historically Kuba Uyezd, Baku Governorate). Father of 7 children with his wife Javahir Kerimova (@I6000000003253500332@), including Kursum Kerimova (@I6000000003244590852@) and Negmatin Kerimov (@I6000000003253364983@).
@@ -6987,4 +6992,12 @@
 0 @N0035@ NOTE Senior administrator and prominent household figure at Princess Emine Tevhide's Mermer Köşk in Istanbul. Maternal aunt of Nazik Belin (@I6000000003692965187@); arranged the introduction and marriage of Nazik Belin to Ali Haydar Aras (Aligeidar Suleimanov, @I6000000003244799397@) in Istanbul in 1951.
 0 @N0036@ NOTE Patriarch of the Gulcheev (Гулчетæ) family in Chikola (historically Volno-Magometanskoye), Irafsky District, North Ossetia. Father of Hadjiismail Gulcheev (@I6000000003244679659@), Hagjimurad Gulchiev (@I6000000004371293686@), Lisa Gulchieva (@I6000000007514876787@), and Rosa Gulchieva (@I6000000007515168201@).
 1 CONT Household recorded in the 1886 Family Lists of Volno-Magometanskoye (Chikola), Vladikavkaz Okrug, Terek Oblast.
+0 @N0037@ NOTE Fəxrəddin Nəcməddin oğlu Kərimov — prominent Azerbaijani oil-and-gas mining engineer-geologist and geoecologist.
+1 CONT Born August 14, 1951 in Khizi village (Xızı), eldest son of WWII veteran Nəcməddin (Negmatin) Kerimov (@I6000000003253364983@). Before turning one, his family moved permanently to Amirjan, Baku, where he attended Secondary Schools #97 and #226 (1958-1968).
+1 CONT Graduated from the Azerbaijan Institute of Oil and Chemistry (now ASOIU), Faculty of Geological Exploration (1969-1975) as a Mining Engineer-Geologist; also earned a management certificate from the University of Lancashire (London, 1997).
+1 CONT Over 50 years in Azerbaijan's oil and gas sector: began at Suraxanıneft (1968); operator to Head of Technical-Production Dept. at Qum adası (Gum Island) NQÇİ (1975-1991); senior researcher at Dənizneftqazlayihə DETLİ, Deputy Head of Technical-Production Dept. at Azneft (1991-1997), Chief Engineer of the Complex Offshore Geological Exploration Administration (KDGKİ, 1997-2005, where he initiated the Offshore Ecological Research Expedition), Deputy Director for Projects at Dənizneftqazlayihə (2006-2009), and Head of the Ecology Dept. at SOCAR headquarters (2009-2014).
+1 CONT Since 2016, Head of the Department of Geoecological Problems of the Oil and Gas Industry at the Oil and Gas Institute (ANAS / Ministry of Science and Education), leading CO2 capture and utilization research (including an MOU with Mitsubishi, Japan).
+1 CONT Author of ~40 scientific papers, 17 patented inventions (including domestic gas-lift inhibitors P950026 and P960007), and 45 rationalization proposals.
+1 CONT Honors: VDNKh Silver Medal (Moscow, 1982), SOCAR Certificate of Honor (1999), "Tərəqqi" (Progress) Medal by Presidential Decree (2013), and "EcoWorld" (Эко Мир) 1st-Degree Diploma & Honorary Badge (Russian Academy of Natural Sciences, 2017).
+1 CONT Source: Prof. Vaqif Qurbanov, "Müdrikliyin zirvə yolunun ömür çalarları", İki Sahil (August 5, 2021).
 0 TRLR
