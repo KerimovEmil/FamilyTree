@@ -1,158 +1,54 @@
 # Ancestor Historical Research & Archival Guide
 
-
-
-
-
-
-
 This document preserves verified historical, biographical, and archival research for the ancestral lines recorded in [`ged/family_tree.ged`](../ged/family_tree.ged).
-
-
-
-
-
-
 
 ---
 
-
-
-
-
-
-
 ## 1. Paternal Great-Grandfather: Aligeidar Suleimanov / Ali Haydar Aras (1903–1967)
-
-
-
-
-
-
 
 * **GEDCOM ID:** `@I6000000003244799397@` ([Profile Page](../ppl/suleimanov/aligeidar_2f0fbb0d.html))
 
-
-
 * **Birth:** May 22, 1903 in **Amirjan (Əmircan), Baku, Azerbaijan** (son of **Ahmed Suleimanov** `@I0005@` and **Sona** `@I0006@`)
-
-
 
 * **Death:** March 7, 1967 in **Gemiç, Gemlik, Bursa, Turkey** (buried with military and civic honors at Gemiç Village Cemetery)
 
-
-
 * **Name in Emigration (Turkey):** **Ali Haydar Aras** (affectionately known in Gemlik as ***"Gemiçli Haydar Bey"***)
-
-
 
 * **Occupation:** Judge & Jurist (`Hüquqşünas / Hakim`) in Khizi and Baku; Archivist & Journalist (`Azərbaycan` newspaper, Berlin, 1943–1945); Royal Estate Manager (Cairo, Egypt, 1946–1948); Agricultural & Poultry Estate Director (Istanbul and Gemlik, Turkey, 1948–1967).
 
-
-
-
-
-
-
 ### Cross-Referenced Family & Biographical Verification
-
-
 
 Aligeidar Suleimanov's life is the subject of the 339-page biographical novel ***"Yaman Ayrılık"*** (*"Yaman ayrılıq"*, Filiz Kitabevi, 2017, ISBN `9789753684774`; Zengin Yayıncılık edition, ISBN `978-6052315-24-8`) written by his adopted daughter in Turkey/Germany, **Samiye Kaplan** (`@I0104@`), and is independently profiled in historian **Dilgam Ahmadov**'s 2025 peer-reviewed *Asia Minor Studies* paper (pp. 93–94). Every family member in `family_tree.ged` matches the published biography and historical articles:
 
-
-
-
-
-
-
 | Family Member in `family_tree.ged` | Details Confirmed in *"Yaman Ayrılık"* & Published Sources |
-
-
-
 | :--- | :--- |
-
-
-
 | **First Wife:** **Kursum Suleimanova** (`@I6000000003244590852@`, 1912–1992) | Referred to as **Gülsüm (Kürsüm)**, daughter of Aligeidar's landlord in **Khizi (Xızı)** (**Halig Kerimov** `@I6000000003253617049@`, b. 1880, & **Javahir Kerimova** `@I6000000003253500332@`). Never remarried after WWII, raised all 5 children alone in Baku, reconnected with Aligeidar by letter in autumn 1966, and passed away in **1992**. |
-
-
-
 | **Brother-in-law:** **Negmatin Kerimov** (`@I6000000003253364983@`) | Referred to as **Nəcməddin** (the 3-year-old younger brother of Kursum). When Aligeidar was transferred from Khizi back to Baku, he brought 3-year-old Negmatin into his household to ease the burden on his father-in-law Halig Kerimov, who had 7 children, and to educate him in Baku. |
-
-
-
 | **5 Children in Baku:** **Sonia Ahmedova** (b. Mar 1929), **Maxura Agazadeh** (b. Sep 1931), **Firangiz Kerimova** (1935–2025), **Ahmad Suleimanov** (1937–1951), **Bahram Suleimanov** (1939–1976) | Confirmed as 3 daughters and 2 sons. Eldest daughter **Sona (Sonia)** sent a photo of her child in the 1966 letter to Turkey; son **Əhməd (Ahmad)** died young from a stray police bullet in Baku; son **Bəhram (Bahram)** passed away at age 37 (Dec 28, 1939 – May 23, 1976). |
-
-
-
 | **Second Wife in Turkey:** **Nazik Belin (Aras)** (`@I6000000003692965187@`, d. 1998) | Relative of Canan Hanım at Princess Emine's *Mermer Köşk* in Istanbul; married Aligeidar in **1951** in Istanbul; passed away in **1998**. |
-
-
-
 | **Adopted Daughter:** **Samiye Kaplan** (`@I0104@`, b. Jan 6, 1951) | Adopted by Aligeidar and Nazik in Gemiç, Gemlik (biological daughter of farm worker Mustafa Çakıcı). Married **Özhan Kaplan** (`@I0105@`) on Jan 24, 1970 and moved to Cologne, Germany; mother of **Hakan Kaplan** (`@I0106@`) and **Melike Kaplan** (`@I0107@`). Reunited with Aligeidar's grandchildren in Istanbul (Oct 2007) and Baku (Jan 2010). |
-
-
-
-
-
-
 
 ### Timeline of Aligeidar Suleimanov's Life
 
-
-
 1. **1903–1941 (Baku & Khizi):** Born May 22, 1903 in Amirjan, Baku. After completing law school and military service, he served as a judge in Khizi, married Kursum Kerimova, had 5 children, and relocated back to Baku along with 3-year-old brother-in-law Negmatin Kerimov.
-
-
 
 2. **1941–1945 (WWII & Berlin):** Mobilized into the Red Army in 1941 and deployed to the **Crimean Front**. Captured by German forces in 1943, he joined the Azerbaijani Legion and worked in Berlin as an archivist and contributor to the legion newspaper ***"Azərbaycan"*** alongside Dr. Məhəmməd Kəngərli, Məcid Musazadə, and Sultan Hacıoğlu.
 
-
-
 3. **1945–1948 (Allied POW Camp in Naples & Asylum Under King Farouk of Egypt):** Captured by US forces in 1945 and interned in Naples, Italy. When the Allies prepared to forcibly repatriate 450 legionnaires to the USSR (where execution awaited), the prisoners prepared poison for collective suicide. Instead, **King Farouk of Egypt** intervened and granted all 450 asylum in Cairo. Living in Egypt from **February 12, 1946 to April 15, 1948**, Aligeidar was personally appointed by King Farouk to manage the King's vast agricultural estate outside Cairo.
-
-
 
 4. **1948/1949–1967 (Turkey as "Ali Haydar Aras"):** Emigrated to Turkey under a special Turkish Grand National Assembly (TBMM) naturalization decree, adopting the surname **Aras**. *(Date note: family/press accounts state 1948, whereas Dilgam Ahmadov's 2025 Asia Minor Studies paper cites **November 8, 1949** — warranting verification against Turkish immigration / İskân Umum Müdürlüğü records.)* In Istanbul, he lived in **Aksaray** and later **Bakırköy**, stayed at Princess Emine's *Mermer Köşk*, married **Nazik Belin** in 1951, and managed agricultural and poultry estates in Halkalı (*Ada Çiftliği*), Sarıyer (*Bozkurt Tavuk Çiftliği*), **Gemiç village in Gemlik (Bursa)**, and General Şükrü Pasha's **Tuzla Çiftliği**. On **September 1, 1952**, Prof. Dr. **Ahmet Caferoğlu** (President of the *Azeri Kardeşleri Yardımlaşma Cemiyeti*) wrote to Turkish MP **Enver Atakan** praising Haydar Aras's character and recommending his expertise in animal husbandry.
 
-
-
 5. **1966–1967 (Reconnection via Maestro Niyazi & Passing):** In 1966, renowned Azerbaijani conductor **Maestro Niyazi** carried a letter, photos, and gold gifts from Aligeidar in Turkey to his family in Baku, returning with a letter titled *"Həyat yoldaşım"* (*My spouse*) from Kursum and family photographs. Having suffered his first heart attack during captivity in Italy, Aligeidar died of a second heart attack on **March 7, 1967** in Gemlik and was buried in Gemiç Village Cemetery.
-
-
-
-
-
-
 
 ### Courtship in Khizi: Family Lore & The "Bucket of Water" Story
 
-
-
 An authentic, vivid oral tradition preserved within the family recounts the dramatic story of how Aligeidar Suleimanov and Kursum Kerimova met in Khizi:
-
-
-
-
-
-
 
 1. **The Bucket of Water from the Second Floor:** In traditional rural Khizi, strict modesty customs meant that young unmarried women kept their faces veiled or covered in the presence of strangers and guests. Aligeidar, who was renting a room on the upper floor of Halig Kerimov's house, was eager to see Kursum's face. He devised a clever ruse: from the second floor, he arranged to pour or drop a bucket of water down near or onto Kursum. Startled and soaked, Kursum instinctively looked straight up to see where the water had come from—giving Aligeidar a clear, direct view of her face. He was instantly captivated by her beauty and resolved that she was the woman he must marry.
 
-
-
 2. **The Conflict with Halig Kerimov & The Jail Episode:** When Aligeidar formally asked for Kursum's hand, her father Halig Kerimov (`@I6000000003253617049@`) adamantly refused to give his blessing to an outsider from Baku. As a young judge and chief legal authority posted to the Khizi court, Aligeidar was not accustomed to being denied; in an audacious exercise of judicial leverage, he ordered Halig temporarily locked up in the local jail to compel him to reconsider his refusal!
 
-
-
 3. **The Emissary to Amirjan & The Uncle's Good Word:** Halig remained determined to protect his daughter and dispatched a trusted relative from Khizi across the province to Amirjan (Aligeidar's native village on the Absheron peninsula) to conduct a discreet background check on Aligeidar's family, character, and lineage. In an extraordinary stroke of fate, the very first local resident the relative met upon arriving in Amirjan and asked about Aligeidar happened to be **Aligeidar's own uncle**! The uncle gave an honorable, highly respected account of Aligeidar and the Suleimanov family, reassuring the relative and convincing Halig to drop his objections and joyfully consent to the marriage.
-
-
-
-
-
-
 
 ### Published Sources & Primary Archival Citations
 
@@ -169,47 +65,25 @@ An authentic, vivid oral tradition preserved within the family recounts the dram
 
 * Samiye Kaplan, *Yaman Ayrılık*, Filiz Kitabevi (Istanbul, 2017, 339 pp., ISBN `9789753684774`) / [Zengin Yayıncılık edition](https://www.zenginyayincilik.com.tr/urun/yaman-ayrilik/) (ISBN `978-6052315-24-8`).
 
+* **Berlin *Azərbaycan* Newspaper Context (1942–1945):** Edited by **Məcid Musazadə** for Azerbaijani legionnaires in Berlin; notably published full coverage, speeches, and photographs of the **November 6–9, 1943 National Azerbaijani Congress (*Milli Azərbaycan Qurultayı*)** in its **November 14, 1943** issue. Preserved issues and related emigration papers are held in ANAS / Azerbaijan state emigration archives and cited in studies by Dilqəm Əhməd and Nəsiman Yaqublu. *(Note: distinct from the 1945–1949 Tabriz newspaper of the same name.)*
 
-
-
-
-
+* **International & Turkish Archival Verification Targets (1943–1949):**
+  * **Arolsen Archives ([collections.arolsen-archives.org](https://collections.arolsen-archives.org)) & Allied POW/DP Records:** Searchable online for WWII DP/POW registration cards in Berlin (1943–1945) and Southern Italy (**Naples / Bagnoli / Capua** Allied camps, 1945–1946), alongside **US NARA RG 226 (OSS)** and **UNRRA** transfer lists prior to the February 1946 embarkation to Egypt.
+  * **Turkish Presidential State Archives — BCA ([katalog.devletarsivleri.gov.tr](https://katalog.devletarsivleri.gov.tr)), Fon `30.18.1.2` (*Bakanlar Kurulu Kararları*, 1948–1949):** Cabinet naturalization and residency decrees for Azerbaijani refugees arriving from Egypt — the exact primary collection needed to resolve the **1948 vs. November 8, 1949** arrival discrepancy for **Ali Haydar Aras**.
 
 ---
 
-
-
-
-
-
-
 ## 2. Maternal Great-Grandfather: Hadjiismail Gulcheev (1906–1987)
-
-
-
-
-
-
 
 * **GEDCOM ID:** `@I6000000003244679659@` ([Profile Page](../ppl/gulcheev/hadjiismail_6a7f2772.html))
 
-
-
 * **Portrait:** [`images/people/Hadjiismail_Gulcheev.jpg`](../images/people/Hadjiismail_Gulcheev.jpg)
-
-
 
 * **Birth:** April 29, 1906 in **Chikola** (historically *Volno-Magometanskoye* until 1925), **Irafsky District, North Ossetia**
 
-
-
 * **Death:** 1987
 
-
-
 * **Spouse:** **Praskovia Gulchieva** (`@I6000000003244729420@`) | **Adopted Daughter:** **Svetlana Bagirova (née Perebeynos / Perebeynose)** (`@I6000000003244727174@`, Apr 29, 1943 – Oct 20, 2011; born in Ukraine during WWII, arrived in Baku by train as a toddler; shares the exact birthday April 29 with Hadjiismail)
-
-
 
 * **Siblings:** **Hagjimurad Gulchiev** (`@I6000000004371293686@`), **Lisa Gulchieva** (`@I6000000007514876787@`), **Rosa Gulchieva** (`@I6000000007515168201@`)
 
@@ -226,86 +100,44 @@ An authentic, vivid oral tradition preserved within the family recounts the dram
   * **1930–1937 Political Repressions (*Book of Memory of RSO–Alania* / *Bessmertny Barak*):** **Габул Данилович Гульчиев** (b. 1912, **Chikola**; sentenced Dec 7, 1937 by NKVD Troika of SOASSR to 10 yrs ITL), **К. Д. Гульчиев** (**Chikola**, 1937), plus Digora kinsmen **Данил Кубадиевич** (b. 1885; 1930, 10 yrs ITL) and **Иван Кубадиевич** (b. 1884; 1930, executed).
   * **WWII Veterans:** **Петр Григорьевич Гульчеев** (Sr. Lt., Digora, 44th RD, Order of the Patriotic War 1st Class — `1418museum.ru`), **Афаил Андреевич Гульчеев** (1907–1978, Lt. Col., AA Artillery — `moypolk.ru`), **Александр Догаевич Гульчеев** (37th Army Voentorg — `pamyat-naroda.ru`).
 
-
-
-
-
-
-
 ### Military Decorations & Uniform Analysis
-
-
 
 Examination of his uniform portrait ([`images/people/Hadjiismail_Gulcheev.jpg`](../images/people/Hadjiismail_Gulcheev.jpg)) alongside family records confirms:
 
-
-
 1. **Rank & Unit:** **Senior Lieutenant (`Старший лейтенант`)**, **261st Guards Rifle Regiment** (*261-й гвардейский стрелковый полк*).
-
-
 
 2. **Right Breast (Combat Orders & Wound Stripe):**
 
-
-
    * **Order of the Patriotic War (`Орден Отечественной войны`)** — large five-pointed radiating star.
-
-
 
    * **Order of the Red Star (`Орден Красной Звезды`)** — smaller five-pointed star next to it.
 
-
-
    * **Combat Wound Stripe (`Нашивка за ранение`)** — horizontal ribbon stripe worn above the orders on the right breast.
 
-
-
 3. **Left Breast (Guards Badge & Campaign Medals):**
-
-
 
    * **Soviet Guards Badge (`Гвардия`)** — confirming his unit held Guards status.
    * **Combat Path Verification Note:** The **261st Guards Rifle Regiment** (*87th Guards Rifle Division*, formed April 16, 1943 from the 1051st Rifle Regiment / 300th Rifle Division after **Stalingrad**) fought in the Donbass (1943), Crimea / Perekop & Sevastopol (1944), Lithuania, and **East Prussia (Assault on Königsberg, April 1945)** — not Warsaw or Berlin (1st Belorussian Front). Because Hadjiismail wears a **Combat Wound Stripe**, he was likely **reassigned from hospital to a 1st Belorussian Front unit** for the 1945 Warsaw–Berlin offensive, or one of the ribbons in the black-and-white portrait may be *For the Capture of Königsberg*; his TsAMO award cards (*наградные листы*) on `pamyat-naroda.ru` will settle this definitively.
 
-
-
    * **Medal "For the Defense of Stalingrad"** (*За оборону Сталинграда*)
-
-
 
    * **Medal "For the Liberation of Warsaw"** (*За освобождение Варшавы*)
 
-
-
    * **Medal "For the Capture of Berlin"** (*За взятие Берлина*)
-
-
 
    * **Medal "For the Victory over Germany in the Great Patriotic War 1941–1945"** (*За победу над Германией*)
 
-
-
-
-
-
-
 ### Archival Search Guide (`pamyat-naroda.ru`)
-
-
 
 Because Digor-Ossetian Muslim names beginning with `Хаджи-` (*Hadjiismail* / *Хаджисмел* / *Хаджи-Исмаил*) were frequently abbreviated or Russified by military clerks, use the following search combinations on [pamyat-naroda.ru](https://pamyat-naroda.ru):
 
-
-
 * **Surname variants:** `Гульчеев`, `Гулчеев`, `Гульчиев`, `Гулчиев`
-
-
 
 * **Given name variants:** `Хаджиисмаил`, `Хаджи-Исмаил`, `Хаджисмел`, `Исмаил`, `Михаил`, or search by birth place **`Чикола`** / **`Ирафский`** + birth year **`1906`**.
 
-
-
 * **1985 Jubilee Card Index (`Юбилейная картотека`):** Because he lived until 1987, he was eligible for the April 6, 1985 Jubilee Order of the Patriotic War (40th Anniversary of Victory), which records exact birth place and award certificate number.
+
+* **Supplemental Veteran & Regional Portals:** Cross-check **Doroga Pamyati ([1418museum.ru](https://1418museum.ru))** and **Immortal Regiment ([moypolk.ru](https://moypolk.ru))** for family-uploaded portraits and biographies of collateral **Gulcheev / Gulchiev** veterans, and **[digoria.com](https://digoria.com)** / **SOIGSI ([soigsi.com](https://soigsi.com))** for Digor-Ossetian and Chikola clan histories.
 
 ### Adopted Daughter: Svetlana Bagirova (née Perebeynos / Perebeynose, 1943–2011)
 
@@ -316,255 +148,106 @@ Because Digor-Ossetian Muslim names beginning with `Хаджи-` (*Hadjiismail* 
   * **Russian Red Cross — Central Tracing Bureau (*ЦРИ РКК*):** Holds the ~**5-million-card WWII "Buguruslan" Evacuation Card Index** (*Бугурусланская картотека эвакуированных*), compiled in arrival regions including Baku and transferred from MVD USSR in 1948. Children under 16 were written onto the cards of accompanying adults — querying all **`Перебейнос`** cards with destination Baku/Azerbaijan (1943–1945) can identify her biological mother or guardian. Website: [crirkk.ru](https://crirkk.ru/) | Email: `CRI1945@redcross.ru` | Address: 107031, Moscow, ul. Kuznetsky Most, 18/7 | Tel: +7 (495) 621-71-75.
   * **State Archive of the Republic of Azerbaijan (*ARDA* — *Azərbaycan Respublikasının Dövlət Arxivi*, 1917–2011; separate from pre-1920 ARDTA):** Email: `arda@milliarxiv.gov.az` | Address: Baku, H. Zardabi Ave. 598. Target collections (1943–1946): **People's Commissariat of Health of Azerbaijan SSR (*Наркомздрав АзССР* / Baku *Горздравотдел*)** *Дом малютки* arrival/departure & adoption books, **Evacuation Commission at SNK Azerbaijan SSR (*Эвакоотдел при СНК АзССР*)**, and **Baku City/District Executive Committees (*Бакгорисполком / Райисполком*)** formal adoption decrees (*решения об усыновлении*).
   * **Azerbaijan Ministry of Justice ZAGS Archive (Baku, 1943–1948):** Holds civil adoption records (*актовые записи об усыновлении*) linking birth surname to adoptive parents; direct descendants can request an archival extract (*архивная справка с иными сведениями*) with proof of kinship.
+  * **Arolsen Archives ([collections.arolsen-archives.org](https://collections.arolsen-archives.org)):** Search WWII *Ostarbeiter* and Displaced Persons (DP) cards under **`Перебейнос` / `Perebeynos`** (1942–1945) to check for displaced biological relatives from Ukraine.
   * *(Note on GARF Moscow: The central Council on Evacuation collection is **GARF Fond R-6822**, which covers June–Dec 1941 only, making ARDA Baku, Baku ZAGS, and the Red Cross Buguruslan index the primary targets for a child born in 1943.)*
 
-
-
-
-
-
-
 ---
-
-
-
-
-
-
 
 ## 3. Pre-1920 Baku Governorate Archival Systems & Census Records
 
-
-
-
-
-
-
 Prior to Sovietization on April 28, 1920 and the establishment of Soviet Civil Registry Offices (ZAGS / *ЗАГС*), civil status in Azerbaijan was maintained under imperial Russian confessional administration. Two major primary record groups held at the **National Archive of the Republic of Azerbaijan** (*Azərbaycan Respublikasının Dövlət Tarix Arxivi* — **ARDTA**, historically **ГИААР**) preserve these ancestral records:
-
-
-
-
-
-
 
 ### A. Mosque Metric Books (Метрические книги мечетей) — ARDTA Fond 290 & Fond 291
 
-
-
 Under the 1872 imperial statute (*"Положение об управлении Закавказским мусульманским духовенством"*), parish Muslim clergy (Mollas and Akhunds) maintained official bound annual metric books in dual Russian and Azerbaijani (written in Arabic/Perso-Arabic Nastaliq and Naskh script).
-
-
 
 * **Fond 290 (*Закавказское мусульманское духовное правление шиитского учения*):** Transcaucasian Shia Spiritual Board (1872–1919), holding consistorial copies of metric books for Shia communities across Baku Uyezd, Kuba Uyezd, Shamakhi Uyezd, Lankaran Uyezd, and Baku City.
 
-
-
 * **Fond 291 (*Закавказское мусульманское духовное правление суннитского учения*):** Transcaucasian Sunni Spiritual Board (1872–1920).
-
-
 
 * **Standard 4-Part Structure of Metric Books:**
 
-
-
   1. **Part I: Births & Namings (*О родившихся / Doğum haqqında*):** Records child's given name, exact birth and naming/circumcision dates, parents' full names and patronymics (`... oğlu / ... qızı`), social estate (`kəndli / rayat`, `bəy`, `tacir / kupec`, `meşşan`), mahalla/village, and officiating Akhund.
-
-
 
   2. **Part II: Marriages (*О бракосочетавшихся / Kəbin haqqında*):** Records groom's name, age, estate, residence; bride's name, age, estate, father's name and residence; authorized legal representatives (*vəkil*); wedding witnesses (*şahidlər*); and the agreed *mahr* (dower in gold tomans/chervontsy/rubles or property).
 
-
-
   3. **Part III: Divorces (*О расторгнувших брак / Talaq haqqında*):** Records conditions, grounds, and dates of divorce.
-
-
 
   4. **Part IV: Deaths (*Об умерших / Vəfat edənlər haqqında*):** Records deceased's name, age, cause of death, burial date, and cemetery.
 
-
-
-
-
-
-
 ### B. Censuses & Household Lists (Посемейные списки) — ARDTA Fond 43 & Fond 50
-
-
 
 * **Fond 43 (*Бакинское губернское податное управление / Бакинская казенная палата*):** Baku Governorate Tax Administration and Baku Treasury Chamber (1840–1921), comprising over 15,800 archival files.
 
-
-
   * **1886 Family Lists (*Посемейные списки 1886 года*):** Conducted pursuant to the military conscription and tax reforms of the Russian Empire. These lists document **every single household (*двор / tüstü*)** in every village of Baku Uyezd and Kuba Uyezd:
-
-
 
     * Head of household (full patronymic);
 
-
-
     * All male family members with exact ages, physical fitness, and conscription category;
-
-
 
     * All female family members (wives, daughters, mothers, sisters);
 
-
-
     * Degree of kinship to household head;
-
-
 
     * Social estate (*сословие* — state peasants, beks, seyyids, merchants, petty bourgeois);
 
-
-
     * Landholdings, orchards, livestock, and real estate.
-
-
 
   * **Earlier Revisions (*Ревизские сказки / Камеральные описания*):** Revisions for Baku and Kuba provinces dating to 1831, 1849, 1863, and 1873.
 
-
-
   * **1897 First General Imperial Census (*Первая всеобщая перепись населения 1897 г.*):** Primary census schedules (Forms A and B) for settlements in Baku Governorate.
-
-
 
 * **Fond 50 (*Бакинское градоначальство / Бакинская мещанская управа*):** Municipal registry of Baku city residents, merchants, and petty bourgeois (*мещане*).
 
-
-
-
-
-
-
 ---
-
-
-
-
-
-
 
 ## 4. Ancestral Profiles & Archival Dossiers (Pre-1920)
 
-
-
-
-
-
-
 | Lineage / Ancestor | Key Individual(s) | Pre-1920 Administrative Jurisdiction | Primary Archival Records |
-
-
-
 | :--- | :--- | :--- | :--- |
-
-
-
 | **Kerimov Line (Khizi)** | **Kerim Kerimov** (`@I0110@`, Patriarch), **Halig Kerimov** (`@I6000000003253617049@`, b. 1880), **Javahir Kerimova** (`@I6000000003253500332@`, b. ~1885), & 7 Children (`@I0111@`, etc.) | **Khizi (Xızı)**, Khizi-Barmak section, **Kuba Uyezd (Кубинский уезд)**, Baku Governorate | **ARDTA Fond 43** (1886 Family Lists of Khizi village, Kuba Uyezd — Kerim Kerimov household) & **ARDTA Fond 290** (Metric books of Khizi Juma Mosque) |
-
-
-
 | **Kerimov Line (Baku)** | **Mürsəl Kerimov** (`@I0112@`, Patriarch; fighter/wrestler, Dagestan origin), **Agakerim Kerimov** (`@I6000000003253535194@`, prominent farmer) & **Fatima Kerimova** (`@I6000000003253353833@`) | **Baku City (Баку)**, Baku Uyezd / Baku City Governorate (*Бакинское градоначальство*); Dagestan origin | **ARDTA Fond 290** (Baku city Shia mosque metric books) & **ARDTA Fond 43 / Fond 50** (Baku municipal registers & family lists); TsGA RD |
-
-
-
 | **Suleimanov Line** | **Suleiman Suleimanov** (`@I0108@`, Patriarch), **Ahmed Suleimanov** (`@I0005@`, b. ~1870–1880), **Uncle Suleimanov** (`@I0109@`), & **Sona** (`@I0006@`) | **Amirjan (Əmircan)**, 2nd Police Section, **Baku Uyezd (Бакинский уезд)**, Baku Governorate | **ARDTA Fond 43** (1886 Family Lists of Amirjan village — Suleiman Suleimanov household) & **ARDTA Fond 290** (1903 Amirjan Mosque Metric Book, birth of Aligeidar) |
-
-
-
 | **Bagirov Line (Paternal)** | **Bagir Bagirov** (`@I0113@`, Patriarch), **Mehti Bagirov** (`@I6000000007514952319@`, b. ~1870–1885) & **Mrs. Bagirova** (`@I0114@`) | **Surakhani (Suraxanı)**, **Baku Uyezd (Бакинский уезд)**, Baku Governorate | **ARDTA Fond 43** (1886 Family Lists of Surakhani village — Bagir Bagirov household) & **ARDTA Fond 290** (Surakhani Mosque Metric Books) |
-
-
-
 | **Maternal Ancestor (Surakhani)** | **Baba /___/** (`@I0067@`) & **Mrs. /___/** (`@I0115@`), parents of **Shirin Bagirova** (`@I6000000003244677973@`) | **Surakhani (Suraxanı)**, **Baku Uyezd (Бакинский уезд)**, Baku Governorate | **ARDTA Fond 290** (Surakhani Mosque Metric Books — marriage of Shirin and Ibragim Bagirov) |
-
-
-
-
-
-
 
 ### 1. Halig Kerimov (b. 1880), Kerim Kerimov (Patriarch), & Javahir Kerimova (~1885) — Khizi Lineage
 
-
-
 * **Historical Geography:** Although Khizi is geographically linked to Absheron via modern roads, under the Russian Empire Khizi was the administrative center of the **Khizi-Barmak section (*Хызинско-Бармахский участок*)** of **Kuba Uyezd (*Кубинский уезд*)** in Baku Governorate. Searches in ARDTA must be directed to **Kuba Uyezd**, not Baku Uyezd.
-
-
 
 * **1886 Family Lists (ARDTA Fond 43):** Halig Kerimov was born in 1880, meaning he was approximately **6 years old** when the 1886 Family Lists were compiled. He is registered as a young boy in the household of his father, the ancestral patriarch **Kerim Kerimov (`@I0110@` / *Керим Керим-оглы* / *Kərim Kərim oğlu*)**, in the village list of **село Хизы, Кубинский уезд**. Finding this entry identifies the great-grandfather and grandfather generations of Kursum Kerimova and Negmatin Kerimov, and provides the patronymic needed to link directly into the published **1831 Quba Province Cameral Description** (see [Phase 2](#phase-2-pre-1886-imperial-revisions-1831-1849-1863-1873--fond-43--fond-24) below).
 
-
-
 * **Mosque Metric Books (ARDTA Fond 290):**
-
-
 
   * Birth and naming record of Halig (c. 1880) in the metric books of the **Khizi Juma Mosque (*Xızı Cümə məscidi*)**.
 
-
-
   * Marriage record (*kəbin*) of Halig Kerimov and **Javahir Kerimova** (c. 1905–1910), detailing Javahir's father's name and family origin in Khizi.
-
-
 
   * Birth records of their 7 children in Khizi:
 
-
-
     1. **Kursum (Kürsüm / Gülsüm, b. 1912, `@I6000000003244590852@`)**
-
-
 
     2. **Negmatin (Nəcməddin, `@I6000000003253364983@`)** — conscripted from Amirjan in 1941; WWII veteran (Azerbaijani National Division, 1942–1945); father of **Fahradin Kerimov** (b. Aug 14, 1951)
 
-
-
     3. **Zarifa Rzaeva (`@I6000000003253481622@`)**
-
-
 
     4. **Ruhsara Rzaeva (`@I6000000003253539241@`)**
 
-
-
     5. **Manii Gulam (`@I6000000003253574277@`)**
-
-
 
     6. **Mirzakerim Kerimov (`@I6000000003253612063@`)**
 
-
-
     7. **Seventh child (`@I0111@`)**
-
-
 
 * **Biographical Details from Family History (*Yaman Ayrılık* & Oral Lore):**
 
-
-
   * Halig was a respected elder and homeowner in Khizi. When young jurist **Aligeidar Suleimanov** completed his legal education and was posted as a judge to Khizi, he rented a room in Halig Kerimov's home.
-
-
 
   * **The Courtship Impasse:** Aligeidar fell in love with Kursum after dropping a bucket of water from the second floor to catch a glimpse of her face. When Halig refused his initial proposal, Aligeidar briefly jailed him using his judicial power. Halig dispatched a relative to Amirjan to investigate Aligeidar's family; by coincidence, the first person the relative asked was Aligeidar's uncle, whose honorable report persuaded Halig to consent.
 
-
-
   * When Aligeidar was transferred back to Baku, to ease the financial burden of raising 7 children on Halig and ensure young Negmatin received the finest education, Aligeidar brought young Negmatin to Baku/Amirjan and raised him in his own home.
 
-  * **Negmatin (Nəcməddin) Kerimov (`@I6000000003253364983@`) & Fahradin Kerimov (`@I6000000004691603034@`, b. Aug 14, 1951):** Published biographical records (*İki Sahil*, Aug 5, 2021, by Prof. Vaqif Qurbanov) document that Nəcməddin moved from Khizi to Amirjan in the 1930s, was conscripted from Amirjan in 1941 and fought in the **Azerbaijani National Division (1942–1945)**, worked on post-war reconstruction in **Leningrad (1945–1950)**, and returned briefly to Khizi in 1950 where his eldest son **Fəxrəddin Nəcməddin oğlu Kərimov** (`images/people/Fahradin_Kerimov.jpg`) was born on **August 14, 1951** before the family relocated permanently back to Amirjan. Fəxrəddin graduated from the Azerbaijan Institute of Oil and Chemistry (1969–1975) as a Mining Engineer-Geologist, spent over 50 years in Azerbaijan's oil and gas sector (*Suraxanıneft*, *Qum adası NQÇİ*, *Azneft*, *Dənizneftqazlayihə*, and SOCAR Ecology Dept.), and since 2016 has headed the **Department of Geoecological Problems of the Oil and Gas Industry** at the **Oil and Gas Institute** (author of ~40 papers, 17 patents, VDNKh Silver Medal 1982, **"Tərəqqi" Medal** 2013, and **EcoWorld** 1st-Degree Diploma 2017).
-
-
-
-
-
-
+  * **Negmatin (Nəcməddin) Kerimov (`@I6000000003253364983@`) & Fahradin Kerimov (`@I6000000004691603034@`, b. Aug 14, 1951):** Published biographical records (*İki Sahil*, Aug 5, 2021, by Prof. Vaqif Qurbanov; ANAS [`science.gov.az`](https://science.gov.az); AZƏRTAC) document that Nəcməddin moved from Khizi to Amirjan in the 1930s, was conscripted from Amirjan in 1941 and fought in the **Azerbaijani National Division (1942–1945)**, worked on post-war reconstruction in **Leningrad (1945–1950)**, and returned briefly to Khizi in 1950 where his eldest son **Fəxrəddin Nəcməddin oğlu Kərimov** (`images/people/Fahradin_Kerimov.jpg`) was born on **August 14, 1951** before the family relocated permanently back to Amirjan. Fəxrəddin graduated from the Azerbaijan Institute of Oil and Chemistry (1969–1975) as a Mining Engineer-Geologist, spent over 50 years in Azerbaijan's oil and gas sector (*Suraxanıneft*, *Qum adası NQÇİ*, *Azneft*, *Dənizneftqazlayihə*, and SOCAR Ecology Dept.), and since 2016 has headed the **Department of Geoecological Problems of the Oil and Gas Industry** at the **Oil and Gas Institute** (author of ~40 papers, 17 patents, VDNKh Silver Medal 1982, **"Tərəqqi" Medal** 2013, and **EcoWorld** 1st-Degree Diploma 2017; currently leading national research on industrial **CO₂ emissions inventory, GIS emissions mapping, and geological carbon capture & storage [CCS]**).
 
 ### 2. Agakerim Kerimov, Mürsəl Kerimov (Patriarch), & Fatima Kerimova — Baku City Lineage
 
@@ -579,47 +262,21 @@ Under the 1872 imperial statute (*"Положение об управлении 
   * **Fond 50 / Fond 43:** Baku City Administration (*Бакинское градоначальство*) and Petty Bourgeois Guild lists (*Бакинская мещанская управа*), recording urban household real estate and guild memberships.
   * **Regional Inquiries in Dagestan (TsGA RD):** Central State Archive of the Republic of Dagestan (*ЦГА РД*) for wrestling/athletic or metric references in southern Dagestan / Derbent / Samur Okrug.
 
-
-
-
-
-
-
 ### 3. Suleiman Suleimanov (Patriarch), Ahmed Suleimanov, Uncle Suleimanov, & Sona — Amirjan Lineage
-
-
 
 * **Historical Geography:** Lived in **Amirjan (*Əmircan*)**, Baku Uyezd, 2nd Police Section. Amirjan is one of the oldest settlements of Absheron, home to the 14th-century Nizamaddin Mosque (1384) and the ancestral home of prominent Azerbaijani philanthropists Murtuza Mukhtarov and Shamsi Asadullayev.
 
-
-
 * **1886 Family Lists (ARDTA Fond 43):** Ahmed Suleimanov was born in the 1870s/1880s. In the 1886 Family Lists of Amirjan village (*село Амирджаны Бакинского уезда*), the household is registered under his father **Suleiman Suleimanov (`@I0108@` / *Süleyman Süleymanov*)**, with Ahmed and his brother (**Uncle Suleimanov `@I0109@`**) listed as young sons.
-
-
 
 * **The Uncle in Amirjan & Family Lore:** In the courtship tradition, when Halig Kerimov's emissary arrived in Amirjan from Khizi to investigate Aligeidar's family, the first person he met and questioned was Aligeidar's uncle (`@I0109@`). The uncle gave a glowing testimony of the family's integrity and standing, resolving the impasse.
 
-
-
 * **Vital Record — Aligeidar Suleimanov's Birth Entry (May 22, 1903):**
-
-
 
   * Registered in **Part I (Births) of the 1903 Metric Book of the Amirjan Mosque** (**ARDTA Fond 290**, Baku Uyezd file for 1903).
 
-
-
   * Record specifies: Child **Ali Heydar (*Əliheydər*)**, born May 22, 1903; Father: **Ahmed son of Suleiman (*Əhməd Süleyman oğlu*)**; Mother: **Sona**.
 
-
-
-
-
-
-
 ### 4. Bagir Bagirov (Patriarch), Mehti Bagirov, & Baba — Surakhani Lineage
-
-
 
 * **Historical Geography & Ethnography:** Lived in **Surakhani (*Suraxanı*)**, Baku Uyezd — directly adjacent to **Amirjan (*Əmircan*)**, ancestral village of the paternal Suleimanov line (today Amirjan is administratively part of Surakhani District). Surakhani was the historic hub of the Absheron oil industry surrounding the ancient Ateshgah temple. According to the **1886 Imperial Census** (*Свод статистических данных о населении Закавказского края, извлеченных из посемейных списков 1886 г.*, Tiflis, 1893, ed. N. K. Seidlitz), Surakhani's indigenous population was historically **Absheron Tat-speaking Shia Muslims** (locally self-identifying as *Pars* / `парсы`) alongside Azerbaijani residents (frequently classified as *"Tatars"* or *"Tats"* in imperial tables).
 
@@ -633,163 +290,92 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 * **Pre-1920 Mosque Metric Books (ARDTA Fond 290):** Because Surakhani's modern mosques (e.g., Heydar Mosque in Yeni Surakhani) were built after the 1990s, pre-1920 Shia vital records should be requested under **Surakhani village parish (`Сураханское сельское общество`)** and, if absent for a given year, cross-checked against neighboring historic **Amirjan**, **Balakhani**, and **Sabunchi** Shia parish metric books.
 
-
-
 * **Ancestral Patronymic Preservation:** Demonstrating the traditional naming custom, Mehti named one of his own sons **Bagir Bagirov (`@I6000000004371641630@`)**, naming him after the grandfather Bagir.
-
-
 
 * **Family in Surakhani:** Mehti Bagirov and his wife **Mrs. Bagirova (`@I0114@`)** were the parents of at least 6 children in Surakhani:
 
-
-
-  1. **Ibragim Bagirov (`@I6000000003244661591@`)**, who married **Shirin Bagirova (`@I6000000003244677973@`)**, daughter of **Baba (`@I0067@`)** and **Mrs. /___/ (`@I0115@`)**, and had **Kamil Bagirov (1939–2005)**.
-
-
+  1. **Ibragim Bagirov (`@I6000000003244661591@`)**, who married **Shirin Bagirova (`@I6000000003244677973@`)**, daughter of **Baba (`@I0067@`)** and **Mrs. /___/ (`@I0115@`)**, and had **Kamil Bagirov (Dec 5, 1939 – Apr 25, 2005)**, who served as a Soviet-era government official overseeing regional administration in the Azerbaijan SSR (see Section 5).
 
   2. **Yousif Bagirov (`@I6000000004371589557@`)**
 
-
-
   3. **Bagir Bagirov (`@I6000000004371641630@`)**
-
-
 
   4. **Sona Bagirova (`@I6000000007514987236@`)**
 
-
-
   5. **Hadija Bagirova (`@I6000000007514703149@`)**
-
-
 
   6. **___ Bagirov (`@I6000000004371671883@`)**
 
-
-
 * **Archival Inquiries:** Both Mehti Bagirov's household and the family of Baba (`@I0067@`) are traceable in the **1886 Surakhani Family Lists (Fond 43)** and the **Surakhani Mosque Metric Books (Fond 290)**.
-
-
-
-
-
-
 
 ---
 
+## 5. Confirmed Modern & Contemporary Family Biographies (20th–21st Century)
 
+Confirmed biographical profiles and contemporary press records for documented family members in [`ged/family_tree.ged`](../ged/family_tree.ged):
 
+### 1. Fəxrəddin Nəcməddin oğlu Kərimov (`@I6000000004691603034@`, b. Aug 14, 1951)
+* **Lineage:** Son of **Negmatin (Nəcməddin) Kerimov** (`@I6000000003253364983@`, Khizi/Amirjan); nephew of **Kursum Suleimanova**.
+* **Career & Modern Press:** Mining Engineer-Geologist (Azerbaijan Institute of Oil and Chemistry, 1969–1975); over 50 years in Azerbaijan's oil and gas sector (*Suraxanıneft*, *Qum adası NQÇİ*, *Azneft*, *Dənizneftqazlayihə*, SOCAR Ecology Dept.). Since 2016, Head of the **Department of Geoecological Problems of the Oil and Gas Industry** at the **Oil and Gas Institute** (Ministry of Science and Education / ANAS). Recent institutional coverage (*science.gov.az*, *AZƏRTAC*) highlights his leadership on **CO₂ emissions inventory for major energy enterprises, GIS emissions mapping, and geological carbon capture & storage (CCS)** in Azerbaijan. Awarded the VDNKh Silver Medal (1982), **"Tərəqqi" Medal** (2013), and **EcoWorld** 1st-Degree Diploma (2017); author of ~40 scientific papers and 17 patents (*İki Sahil*, Aug 5, 2021).
 
+### 2. Natiq Ağazadə (`@I6000000004371425191@`, 1954–2012) & Şəfəq Məlikova (`@I6000000004371450229@`, b. May 15, 1956)
+* **Lineage:** Children of **Anver Agazadeh** (`@I6000000004370927749@`) and **Maxura Agazadeh** (`@I6000000003244828247@`, b. Sep 1931); grandchildren of **Aligeidar Suleimanov** & **Kursum Suleimanova**.
+* **Natiq Ağazadə (1954–2012):** Prominent Azerbaijani business leader and quality-management specialist who served as **Director General / CEO of Zygon Caspian Consulting (ZCC)** in Baku. Featured in Azerbaijani business press (*Trend.az*, *AZƏRTAC*) for pioneering international quality management and food safety certifications (**ISO 9001**, **HACCP**) across Azerbaijani industrial enterprises and financial institutions.
+* **Şəfəq Məlikova (b. May 15, 1956):** Physician specializing in **pediatrics** (confirmed by family records).
 
+### 3. Kamil İbrahim oğlu Bağırov (`@I6000000003244534928@`, Dec 5, 1939 – Apr 25, 2005)
+* **Lineage:** Son of **Ibragim Bagirov** (`@I6000000003244661591@`) and **Shirin Bagirova** (`@I6000000003244677973@`) of Surakhani; husband of **Svetlana Bagirova (née Perebeynos)** (`@I6000000003244727174@`).
+* **Career & Archival Lead:** Served as a **Soviet-era government official in the Azerbaijan SSR** overseeing regional state administration (confirmed by family history).
+  * **Targeted Archival Repositories for Service & Personnel Files (*Личное дело*):**
+    * **Archive of Political Documents of the Administrative Department of the President of the Republic of Azerbaijan (*ARPİİ SSA* — formerly the Communist Party Archive of Azerbaijan SSR):** Holds Communist Party regional committee (*raykom*) nomenklatura dossiers, appointment decrees, and biographical questionnaires (*личный листок по учёту кадров*).
+    * **State Archive of the Republic of Azerbaijan (*ARDA*, `arda@milliarxiv.gov.az`):** Holds Soviet-era district executive committee (*rayispolkom*) and Council of Ministers of Azerbaijan SSR personnel and administrative records.
 
+### 4. Rəşad Həsən oğlu Əhmədov (`@I6000000004371277382@`, Sep 19, 1977 – Dec 25, 2024) & İmran Həsən oğlu Əhmədov (`@I6000000004371255263@`, b. Nov 27, 1982)
+* **Lineage:** Sons of **Həsən Əhmədov** (`@I6000000004371243451@`, 1949–2019) and **Lətifə Əhmədova** (`@I6000000004370966635@`, 1950–2020); grandsons of **Sonia Ahmedova** (`@I6000000003244781365@`, b. Mar 1929) and great-grandsons of **Aligeidar Suleimanov** & **Kursum Suleimanova**.
+* **Rəşad Əhmədov (1977–2024):** Originally from **Amirjan (Əmircan)**, Baku, and engaged in the fisheries business in Baku. Tragically perished on **December 25, 2024** aboard **Azerbaijan Airlines (AZAL) Flight 8243** (Baku–Grozny), which crashed near **Aktau, Kazakhstan**, while traveling to Grozny for a business contract. Laid to rest in the **Amirjan village cemetery** (*Presssport.az*, *News24.az*, *Oxu.az*, Dec 2024).
+* **İmran Əhmədov (b. Nov 27, 1982):** Younger brother of Rəşad; **former footballer** who competed in the Azerbaijan Championship (historical league rosters list him with **Ədliyyə Baku** in the 2006/2007 season). Spoke publicly in Azerbaijani media following the December 2024 tragedy to honor his brother's memory (*Presssport.az*, Dec 2024).
 
-## 5. Practical Guide: Submitting Archival Requests to ARDTA
+---
 
-
-
-
-
-
+## 6. Practical Guide: Submitting Archival Requests to ARDTA
 
 To obtain certified archival extracts (*arxiv arayışı / архивная справка*) or digitized copies of the original Arabic/Russian records, family researchers can contact the State Historical Archive of Azerbaijan:
 
-
-
-
-
-
-
 * **Institution:** Central State Historical Archive of the Republic of Azerbaijan (*Azərbaycan Respublikasının Dövlət Tarix Arxivi* — ARDTA)
-
-
 
 * **Parent Agency:** National Archival Department under the Cabinet of Ministers of the Republic of Azerbaijan (*Milli Arxiv İdarəsi*)
 
-
-
 * **Official Inquiries Email:** `ardta@milliarxiv.gov.az` / `contact@milliarxiv.gov.az`
-
-
 
 * **Address:** 3 Ziya Bunyadov Avenue, Baku, Azerbaijan (AZ1108)
 
-
-
-
-
-
-
 ### Recommended Request Format & Parameters:
-
-
 
 1. **Specify Exact Administrative Geography:**
 
-
-
    * For **Halig Kerimov**: *Baku Governorate, Kuba Uyezd, Khizi-Barmak section, village of Khizi* (*село Хизы, Хызинский участок, Кубинский уезд, Бакинская губерния*).
-
-
 
    * For **Ahmed Suleimanov / Aligeidar Suleimanov**: *Baku Governorate, Baku Uyezd, village of Amirjan* (*село Амирджаны, Бакинский уезд, Бакинская губерния*).
 
-
-
    * For **Mehti Bagirov / Baba / Ibragim Bagirov**: *Baku Governorate, Baku Uyezd, village of Surakhani* (*село Сураханы, Бакинский уезд, Бакинская губерния*).
-
-
 
    * For **Agakerim Kerimov**: *City of Baku, Shia parish mosques / Baku Petty Bourgeois Board* (*г. Баку, приходские шиитские мечети / Бакинская мещанская управа*).
 
-
-
 2. **Specify Archival Collections:**
-
-
 
    * **Fond 43 (*Бакинская казенная палата*):** Request lookup in the **1886 Family Lists (*Посемейные списки 1886 г.*)** for the respective village (Khizi, Amirjan, or Surakhani).
 
-
-
    * **Fond 290 (*Закавказское шиитское духовное правление*):** Request lookup in the **Mosque Metric Books (*Метрические книги мечетей*)** for birth, marriage, or death records across the 1872–1919 period.
-
-
 
 3. **Language of Records:**
 
-
-
    * Records are indexed in Russian and Arabic script (*Əski əlifba* / Perso-Arabic). Including both Cyrillic and Azerbaijani Latin spellings of names and patronymics facilitates staff indexing.
 
-
-
-
-
-
-
-
-
-
-
 ---
-
-
-
-
-
-
-
----
-
-
 
 ## 7. Strategic Master Plan: Methodologies for Searching Additional Relatives & Vital Statistics
 
-
-
 To expand the family tree with further generations, siblings, collateral branches, and precise biographical dates, the following multi-phase research strategy should be executed:
-
-
 
 ```mermaid
 
@@ -815,8 +401,6 @@ flowchart TD
 
 ```
 
-
-
 ### Phase 1: 1886 Imperial Family Lists Extraction (Fond 43, Baku Treasury Chamber)
 
 The 1886 Family Lists (*Посемейные списки 1886 г.*) are the single most comprehensive census baseline for Baku Governorate. Each household schedule (*посемейный список / tüstü siyahısı*) documents every resident under one roof:
@@ -834,8 +418,6 @@ The 1886 Family Lists (*Посемейные списки 1886 г.*) are the sin
 2. **Recovering Missing Female Ancestors:**
 
    * While metric books sometimes omit maternal lines if marriages took place in another village, the 1886 lists explicitly record all resident wives and daughters by given name.
-
-
 
 ### Phase 2: Pre-1886 Imperial Revisions (1831, 1849, 1863, 1873 — Fond 43 & Fond 24)
 
@@ -867,8 +449,6 @@ The 1831 cameral survey of Quba Province — which includes **Khizi** under **V.
 | **24. Sayad Xızı kəndi** (p. 440) | #55 | ***Mirzə** Yusif oğlu* (60) — son: *Məhəmməd* (~30); grandsons: ***Kərim** Məhəmməd oğlu* (8), *Hüseyn* (6), ***Xalıqverdi** Yusif oğlu* (5 mos.) | Notable naming cluster (*Mirzə*, *Kərim*, *Xalıqverdi*) alongside the tree's *Halig/Xaliq* and *Mirzakerim*; requires 1886 confirmation. |
 | **24. Sayad Xızı kəndi** (p. 441) | #95 | *Fətəli Ramazan oğlu* (60) — sons: ***Kərim*** (18), ***Məhəmmədkərim*** (12), *Aslan* (8) | Tax-exempt *rəncbər* household; *Kərim* born c. 1813. |
 
-
-
 ### Phase 3: Mosque Metric Books Vital Verification (Fond 290)
 
 1. **Khizi Juma Mosque (Xızı Cümə məscidi):**
@@ -891,8 +471,6 @@ The 1831 cameral survey of Quba Province — which includes **Khizi** under **V.
 
    * Vital records for Bagir Bagirov, Mehti Bagirov, Baba, and their spouses.
 
-
-
 ### Phase 4: Soviet Civil Registry (ZAGS / ASAN Xidmət) & Court Archives (1920–1960s)
 
 1. **Death Certificates (Vəfat haqqında şəhadətnamə):**
@@ -903,8 +481,6 @@ The 1831 cameral survey of Quba Province — which includes **Khizi** under **V.
 
    * Files from the Khizi District People's Court (*Xızı Xalq Məhkəməsi*) where Aligeidar served as judge, preserving official service personnel records and landlord tenancy agreements.
 
-
-
 ### Phase 5: Military Conscription Databases (1941–1945)
 
 1. **Central Archives of the Ministry of Defense (TsAMO / Pamyat Naroda):**
@@ -912,8 +488,6 @@ The 1831 cameral survey of Quba Province — which includes **Khizi** under **V.
    * Query soldiers mobilized from **Kuba/Khizi RVK** (surnames Kerimov, Rzaev), **Ordzhonikidze/Surakhani RVK** (surnames Bagirov), and **Voroshilov/Amirjan RVK** (surnames Suleimanov).
 
    * Identifies collateral brothers, cousins, and uncles of Kursum, Aligeidar, and Ibragim Bagirov who served in the Great Patriotic War.
-
-
 
 ### Phase 6: Epigraphic Fieldwork (Historical Cemeteries)
 
@@ -925,8 +499,6 @@ The 1831 cameral survey of Quba Province — which includes **Khizi** under **V.
 
    * Gravestone documentation of Bagirov and Kerimov ancestral burial plots.
 
-
-
 ### Phase 7: Diasporic Oral History & Personal Archives
 
 1. **"Yaman Ayrılık" Family Archive (Turkey & Germany):**
@@ -937,119 +509,59 @@ The 1831 cameral survey of Quba Province — which includes **Khizi** under **V.
 
    * Recording living recollections of senior descendants regarding ancestral homes, oral lore, and collateral relatives.
 
+### Phase 8: Creative Digital, Cartographic & International Archival Resources
 
+Beyond traditional civil registries and mosque metric books, several digitized international, cartographic, and open-data collections provide rich historical context and unexpected genealogical leads across all four ancestral regions:
+
+1. **Pre-1920 Baku City Directories (*Весь Баку*, *Баку и его район*, 1910–1915):**
+   * **Repositories:** **OurBaku ([ourbaku.com](https://ourbaku.com))**, **State Public Historical Library of Russia ([elib.shpl.ru](https://elib.shpl.ru))**, **Tsarskoye Selo Digital Library ([book-olds.ru](https://book-olds.ru))**, and **Presidential Library of Azerbaijan ([preslib.az](https://preslib.az))**.
+   * **Use Case:** Search for urban residents, merchants, guild members, and oilfield personnel in Baku City, Surakhani, and Amirjan (**Agakerim Kerimov**, **Mürsəl Kerimov**, **Bagirov**, **Suleimanov**).
+
+2. **Historical Military Topographic Maps & Declassified Cold War Satellite Imagery:**
+   * **1880s–1910s Russian Imperial Maps:** The *5-verst Military Topographic Map of the Caucasus* (*Пятиверстная карта Кавказского края*) and 1-verst Absheron sheets on **[etomesto.ru](https://etomesto.ru)** and **[retromap.ru](https://retromap.ru)** show the pre-Soviet street layouts of **Amirjan, Surakhani, Khizi, and Volno-Magometanskoye (Chikola)**.
+   * **1960s–1970s Declassified CORONA Satellite Imagery (USGS EarthExplorer):** High-resolution historical satellite frames capture **Gemiç (Gemlik, Turkey)** as it appeared during Aligeidar Suleimanov's final years (1960s), as well as mid-20th-century **Amirjan, Surakhani, Khizi, and Chikola** prior to modern urbanization.
+
+3. **WWII International & Turkish State Archives (1942–1949):**
+   * **Arolsen Archives ([collections.arolsen-archives.org](https://collections.arolsen-archives.org)):** Free online index of WWII Displaced Persons (DP), POW, and *Ostarbeiter* cards — relevant both for **Aligeidar Suleimanov** (Berlin 1943–1945; Naples/Bagnoli/Capua camps 1945–1946) and **Svetlana Bagirova's** biological surname **`Перебейнос` / `Perebeynos`** (Ukraine, 1942–1945).
+   * **Turkish Presidential State Archives — BCA ([katalog.devletarsivleri.gov.tr](https://katalog.devletarsivleri.gov.tr)):** Query **Fon `30.18.1.2`** (*Bakanlar Kurulu Kararları*, 1948–1949) for the cabinet naturalization decrees covering Azerbaijani refugees arriving from Egypt to verify **Ali Haydar Aras's** exact naturalization date.
+
+4. **Soviet Political Repression & Open-Data Databases (1922–1941):**
+   * **OpenList ([openlist.wiki](https://openlist.wiki)) & Bessmertny Barak ([bessmertnybarak.com](https://bessmertnybarak.com)):** Index hundreds of NKVD/AzChK files for **Surakhani (Ordzhonikidze District)**, **Amirjan**, **Khizi**, and **Chikola** (including the 1922 Surakhani oilfield cases and 1930–1938 Great Terror files), useful for identifying collateral **Suleimanov, Bagirov, Kerimov, and Gulcheev** relatives.
+
+5. **WWII Veteran Portrait & Family Story Portals:**
+   * Alongside `pamyat-naroda.ru`, search **Doroga Pamyati ([1418museum.ru](https://1418museum.ru))** and **Immortal Regiment ([moypolk.ru](https://moypolk.ru))** for family-submitted photographs and biographies across all surnames (**Gulcheev/Gulchiev, Suleimanov, Kerimov, Bagirov, Perebeynos**).
+
+6. **Soviet-Era State & Party Personnel Archives (1920–1991):**
+   * **ARPİİ SSA** (Archive of Political Documents, Baku) and **ARDA** (`arda@milliarxiv.gov.az`) for official *raykom* / *rayispolkom* personnel dossiers (e.g., **Kamil İbrahim oğlu Bağırov**, 1939–2005) and 1920s–1930s judicial service files (e.g., **Aligeidar Suleimanov**, Khizi People's Court).
 
 ---
 
-## 6. Comprehensive Multilingual & Transliteration Reference Table
-
-
-
-
-
-
+## 8. Comprehensive Multilingual & Transliteration Reference Table
 
 Because Russian imperial clerks, Soviet ZAGS registrars, Arabic-script Islamic mollas, and modern Azerbaijani registries transcribed names differently, use the following multilingual matrix when querying archives or databases:
 
-
-
-
-
-
-
 | GEDCOM Primary Name | Azerbaijani Latin | Russian Cyrillic (Imperial & Soviet) | Arabic Script (*Əski əlifba*) | Variant Transliterations |
-
-
-
 | :--- | :--- | :--- | :--- | :--- |
-
-
-
 | **Halig Kerimov** (`@I6000000003253617049@`) | Xaliq Kərimov / Xaliq Kərim oğlu | Халиг Керимов / Халик Керим-оглы | خالق كریموف / خالق كریم اوغلو | Khalig Kerimov, Khaliq Karimov |
-
-
-
 | **Agakerim Kerimov** (`@I6000000003253535194@`) | Ağakərim Kərimov / Ağakərim Kərim oğlu | Агакерим Керимов / Ага Керим Керим-оглы | آقاكریم كریموف / آقا كریم كریم اوغلو | Aghakerim Kerimov, Agakarim Karimov |
-
-
-
 | **Ahmed Suleimanov** (`@I0005@`) | Əhməd Süleymanov / Əhməd Süleyman oğlu | Ахмед Сулейманов / Ахмед Сюлейманов | احمد سلیمانوف / احمد سلیمان اوغلو | Ahmad Suleymanov, Akhmed Suleymanov |
-
-
-
 | **Mehti Bagirov** (`@I6000000007514952319@`) | Mehdi Bağırov / Mehdi Bağır oğlu | Мехти Багиров / Мехди Багир-оглы | مهدی باقروف / مهدی باقر اوغلو | Mehdi Baghirov, Mekhti Bagirov |
-
-
-
 | **Baba** (`@I0067@`) | Baba | Баба | بابا | Baba |
-
-
-
 | **Aligeidar Suleimanov** (`@I6000000003244799397@`) | Əliheydər Süleymanov / Ali Haydar Aras | Алигейдар Сулейманов / Али-Гейдар | علی حیدر سلیمانوف | Aliheydar Suleymanov, Gemiçli Haydar Bey |
-
-
-
 | **Kursum Suleimanova** (`@I6000000003244590852@`) | Kürsüm Süleymanova / Gülsüm Kərimova | Курсум Сулейманова / Гюльсум Керимова | كلثوم كريموا / كلثوم خالق قیزی | Gulsum Kerimova, Kulsum Suleymanova |
-
-
-
 | **Javahir Kerimova** (`@I6000000003253500332@`) | Cəvahir Kərimova | Джавахир Керимова / Джаваир Керимова | جواهر كريموا | Dzhavakhir Kerimova |
-
-
-
 | **Fatima Kerimova** (`@I6000000003253353833@`) | Fatma Kərimova / Fatimə Kərimova | Фатима Керимова / Фатма Керимова | فاطمه كريموا | Fatma Kerimova |
-
-
-
 | **Ibragim Bagirov** (`@I6000000003244661591@`) | İbrahim Bağırov / İbrahim Mehdi oğlu | Ибрагим Багиров / Ибрагим Мехти-оглы | ابراهیم باقروف | Ibrahim Bagirov, Ibrahim Baghirov |
-
-
-
 | **Shirin Bagirova** (`@I6000000003244677973@`) | Şirin Bağırova / Şirin Baba qızı | Ширин Багирова / Ширин Баба-кызы | شیرین باقرووا | Shirin Bagirova |
-
-
-
 | **Hadjiismail Gulcheev** (`@I6000000003244679659@`) | Hadjiismail Gulcheev | Хаджиисмаил Гульчеев / Хаджи-Исмаил Гульчиев | — | Hadjismail Gulcheev, Гулчетæ Хадзыисмайл |
-
-
-
 | **Suleiman Suleimanov** (`@I0108@`) | Süleyman Süleymanov | Сулейман Сулейманов | سلیمان سلیمانوف | Suleyman Suleymanov |
-
-
-
 | **Uncle Suleimanov** (`@I0109@`) | Əmi Süleymanov | Дядя Сулейманов | عمو سلیمانوف | Uncle Suleimanov, Emi Suleymanov |
-
-
-
 | **Kerim Kerimov (Khizi)** (`@I0110@`) | Kərim Kərimov | Керим Керимов | كریم كریموف | Karim Karimov |
-
-
-
 | **Seventh Child Kerimov** (`@I0111@`) | ___ Kərimov/a | ___ Керимов/а | ___ كریموف | ___ Kerimov |
-
-
-
 | **Mürsəl Kerimov (Baku)** (`@I0112@`) | Mürsəl Kərimov | Мюрсал Керимов | مرسل كریموف | Mursel Karimov |
-
-
-
 | **Bagir Bagirov** (`@I0113@`) | Bağır Bağırov | Багир Багиров | باقر باقروف | Baghir Baghirov |
-
-
-
 | **Mrs. Bagirova** (`@I0114@`) | ___ Bağırova | ___ Багирова | ___ باقرووا | ___ Bagirova |
-
-
-
 | **Mrs. /___/** (`@I0115@`) | ___ /___/ | ___ /___/ | ___ /___/ | ___ /___/ |
 
-
-
-
-
-
-
 *Ready-to-send archival request email templates are available for Azerbaijan ([`docs/ARDTA_ARCHIVAL_REQUEST_EMAIL.md`](ARDTA_ARCHIVAL_REQUEST_EMAIL.md)) and North Ossetia ([`docs/TSGA_RSO_ALANIA_REQUEST_EMAIL.md`](TSGA_RSO_ALANIA_REQUEST_EMAIL.md)).*
-
-
 
