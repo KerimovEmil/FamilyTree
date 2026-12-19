@@ -35,15 +35,15 @@ This document provides official, ready-to-send application emails for submitting
 
 Уважаемые сотрудники Центрального государственного архива РСО-Алания!
 
-Прошу Вас оказать содействие в поиске генеалогических и биографических сведений о моих предках по линии прадеда — Гульчеева (Гульчиева) Хаджиисмаила, родившегося 29 апреля 1906 года в селении Чикола (исторически — селение Вольно-Магометанское / Магометанское, 3-й участок Владикавказского округа Терской области).
+Прошу Вас оказать содействие в поиске генеалогических и биографических сведений о моих предках по линии прадеда — Гульчеева (Гульчиева) Хаджиисмаила Шамиловича, родившегося 29 апреля 1906 года в селении Чикола (исторически — селение Вольно-Магометанское / Магометанское, 3-й участок Владикавказского округа Терской области).
 
 Известные сведения о семье:
-• Прадед: Гульчеев (Гулчеев / Гульчиев) Хаджиисмаил (осет. дигор. Гулчетæ), родился 29.04.1906 г. в с. Вольно-Магометанское (Чикола), скончался в 1987 г. Участник Великой Отечественной войны (старший лейтенант, 261-й гвардейский стрелковый полк; награждён орденами Отечественной войны и Красной Звезды).
+• Прадед: Гульчеев (Гулчеев / Гульчиев) Хаджиисмаил Шамилович (осет. дигор. Гулчетæ), родился 29.04.1906 г. в с. Вольно-Магометанское (Чикола), скончался в 1987 г. Участник Великой Отечественной войны (старший лейтенант, 261-й стрелковый полк и 814-й артиллерийский полк 274-й стрелковой дивизии; награждён орденами «Знак Почёта» [1940], Красной Звезды [1944] и Отечественной войны II ст. [дважды, 1945]).
 • Его родные брат и сёстры:
-  - Гульчиев (Гульчеев) Хаджимурад (Хаджимурат)
-  - Гульчиева (Гульчеева) Лиза
-  - Гульчиева (Гульчеева) Роза
-• Его родители (прапрадед и прапрабабушка): отец — Гульчеев (имя неизвестно), родился ориентировочно в 1870–1880 гг. в с. Вольно-Магометанское (Чикола); мать — родилась ориентировочно в 1875–1885 гг.
+  - Гульчиев (Гульчеев) Хаджимурад (Хаджимурат) Шамилович
+  - Гульчиева (Гульчеева) Лиза Шамиловна
+  - Гульчиева (Гульчеева) Роза Шамиловна
+• Его родители (прапрадед и прапрабабушка): отец — Гульчеев Шамиль, родился ориентировочно в 1870–1880 гг. в с. Вольно-Магометанское (Чикола); мать — родилась ориентировочно в 1875–1885 гг.
 
 Прошу сообщить о возможности проведения архивного поиска и получения архивной справки (а также, по возможности, сканированных копий листов) по следующим документам:
 1. Фонд 30 («Владикавказское окружное полицейское управление»): Посемейные списки жителей селения Магометанское (Вольно-Магометанское / Чикола) за 1886 год (опубликованы также в Томе 9 серии «Архивный фонд Осетии», Владикавказ, 2023) — прошу выписать все дворы и состав семей с фамилией Гульчеевы / Гулчеевы / Гульчиевы / Гулчиевы.
@@ -71,7 +71,7 @@ This document provides official, ready-to-send application emails for submitting
 ```text
 To the Director of the Central State Archive of the Republic of North Ossetia–Alania,
 
-I respectfully request your assistance in researching genealogical records for my maternal great-grandfather, Hadjiismail Gulcheev (Гульчеев / Гульчиев Хаджиисмаил), born April 29, 1906 in Chikola (historically Volno-Magometanskoye / Magometanskoye, 3rd Section of Vladikavkaz Okrug, Terek Oblast; died 1987; WWII Senior Lieutenant, 261st Guards Rifle Regiment), and his siblings Hagjimurad, Lisa, and Rosa Gulchiev(a).
+I respectfully request your assistance in researching genealogical records for my maternal great-grandfather, Hadjiismail Shamilovich Gulcheev (Гульчеев / Гульчиев Хаджиисмаил Шамилович), born April 29, 1906 in Chikola (historically Volno-Magometanskoye / Magometanskoye, 3rd Section of Vladikavkaz Okrug, Terek Oblast; died 1987; WWII Senior Lieutenant, 261st Rifle Regt. & 814th Artillery Regt., 274th Rifle Division), his father Shamil Gulcheev (Шамиль Гульчеев, b. abt 1870–1880), and his siblings Hagjimurad, Lisa, and Rosa Gulchiev(a).
 
 Specifically, I request an archival extract (and, if available, digital scans) from:
 1. Fond 30 (Vladikavkaz Okrug Police Administration): 1886 Family Lists of Volno-Magometanskoye / Magometanskoye (also published in Vol. 9 of "Archival Fund of Ossetia", Vladikavkaz, 2023) — all households recorded under the surname Gulcheev / Gulchiev (Гульчеев, Гулчеев, Гульчиев, Гулчиев).

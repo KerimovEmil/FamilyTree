@@ -36,7 +36,7 @@ Aligeidar Suleimanov's life is the subject of the 339-page biographical novel **
 
 3. **1945–1948 (Allied POW Camps in Campania/Naples & Asylum Under King Farouk of Egypt):** Captured by US forces in 1945 and interned in the Allied Displaced Persons / POW camp network around Naples, Italy (**Bagnoli, Aversa, and Capua**). When the Allies prepared to forcibly repatriate 450 legionnaires to the USSR under **Operation Keelhaul** (where execution awaited), the prisoners prepared poison for collective suicide. Instead, **King Farouk of Egypt** intervened and granted all 450 asylum in Cairo. Living in Egypt from **February 12, 1946 to April 15, 1948**, Aligeidar was personally appointed by King Farouk to manage the King's vast agricultural estate outside Cairo.
 
-4. **1948/1949–1967 (Turkey as "Ali Haydar Aras"):** Emigrated to Turkey under a special Turkish Grand National Assembly (TBMM) naturalization decree, adopting the surname **Aras**. *(Arrival & Vessel Verification: while family/press accounts state 1948, Dilgam Ahmadov's 2025 Asia Minor Studies paper cites **November 8, 1949** — corroborated by Turkish/Azerbaijani archival press [TTK / Ədəbiyyat Qəzeti] documenting the **November 1949** arrival of Azerbaijani refugees from Egypt aboard the Turkish passenger vessel **SS İstanbul** [İstanbul gemisi], who were initially lodged at **Sirkeci Göçmen Evleri** in Istanbul under the Ministry of Health and Social Assistance's **İskân Umum Müdürlüğü**.)* In Istanbul, he lived in **Aksaray** and later **Bakırköy**, stayed at Princess Emine's *Mermer Köşk*, married **Nazik Belin** in 1951, and managed agricultural and poultry estates in Halkalı (*Ada Çiftliği*), Sarıyer (*Bozkurt Tavuk Çiftliği*), **Gemiç village** (historically linked to **Gemlik**, today administratively **Orhangazi District, Bursa Province**, `40.4077° N, 29.2801° E`), and General Şükrü Pasha's **Tuzla Çiftliği**. On **September 1, 1952**, Prof. Dr. **Ahmet Caferoğlu** (President of the *Azeri Kardeşleri Yardımlaşma Cemiyeti*) wrote to Turkish MP **Enver Atakan** praising Haydar Aras's character and recommending his expertise in animal husbandry.
+4. **1948/1949–1967 (Turkey as "Ali Haydar Aras"):** Emigrated to Turkey under a special Turkish Grand National Assembly (TBMM) naturalization decree, adopting the surname **Aras**. *(Arrival & Vessel Verification: while family/press accounts state 1948, Dilgam Ahmadov's 2025 Asia Minor Studies paper cites **November 8, 1949** — corroborated by Turkish/Azerbaijani archival press [TTK / Ədəbiyyat Qəzeti] documenting the **November 1949** arrival of Azerbaijani refugees from Egypt aboard the Turkish passenger vessel **SS İstanbul** [İstanbul gemisi], who were initially lodged at **Sirkeci Göçmen Evleri** in Istanbul under the Ministry of Health and Social Assistance's **İskân Umum Müdürlüğü**.)* In Istanbul, he lived in **Aksaray** and later **Bakırköy**, stayed at **Princess Emine's *Mermer Köşk*** (linking directly to the Egyptian Khedival royal family — *Emine Valide Paşa*, wife of Khedive Tewfik Pasha and mother of the last Khedive Abbas Hilmi II, explaining the personal bridge from King Farouk's Cairo estate to Istanbul), married **Nazik Belin** in 1951, and managed agricultural and poultry estates in Halkalı (*Ada Çiftliği*, preserved today in western Istanbul's *Ada Çiftliği Caddesi* / *Enver Adakan Caddesi* corridor), Sarıyer (*Bozkurt Tavuk Çiftliği*), **Gemiç village** (historically linked to **Gemlik**, today administratively **Orhangazi District, Bursa Province**, `40.4077° N, 29.2801° E`), and **General Mehmed Şükrü Pasha's *Tuzla Çiftliği*** (the agricultural estate in the Gemlik/Bursa region associated with the family of Edirne Defender Mehmed Şükrü Pasha and his son **Danış Ekim Bey**). On **September 1, 1952**, Prof. Dr. **Ahmet Caferoğlu** (President of the *Azeri Kardeşleri Yardımlaşma Cemiyeti*) wrote to Turkish MP **Enver Atakan** praising Haydar Aras's character and recommending his expertise in animal husbandry.
 
 5. **1966–1967 (Reconnection via Maestro Niyazi & Passing):** In 1966, renowned Azerbaijani conductor **Maestro Niyazi** carried a letter, photos, and gold gifts from Aligeidar in Turkey to his family in Baku, returning with a letter titled *"Həyat yoldaşım"* (*My spouse*) from Kursum and family photographs. Having suffered his first heart attack during captivity in Italy, Aligeidar died of a second heart attack on **March 7, 1967** in Gemlik and was buried in Gemiç Village Cemetery.
 
@@ -87,7 +87,7 @@ An authentic, vivid oral tradition preserved within the family recounts the dram
 
 * **Siblings:** **Hagjimurad Gulchiev** (`@I6000000004371293686@`), **Lisa Gulchieva** (`@I6000000007514876787@`), **Rosa Gulchieva** (`@I6000000007515168201@`)
 
-* **Parents:** **`___ Gulcheev`** (`@I0121@`, b. abt 1875, Chikola) & **`___ /___/`** (`@I0122@`, b. abt 1880, Chikola)
+* **Parents:** **Shamil Gulcheev (*Шамиль Гульчеев*)** (`@I0121@`, b. abt 1875, Chikola — given name confirmed via TsAMO patronymic `Шамилович`) & **`___ /___/`** (`@I0122@`, b. abt 1880, Chikola)
 
 ### Historical Context: Chikola (*Volno-Magometanskoye*) & the Gulcheev (*Гулчетæ*) Clan
 
@@ -100,32 +100,22 @@ An authentic, vivid oral tradition preserved within the family recounts the dram
   * **1930–1937 Political Repressions (*Book of Memory of RSO–Alania* / *Bessmertny Barak*):** **Габул Данилович Гульчиев** (b. 1912, **Chikola**; sentenced Dec 7, 1937 by NKVD Troika of SOASSR to 10 yrs ITL), **К. Д. Гульчиев** (**Chikola**, 1937), plus Digora kinsmen **Данил Кубадиевич** (b. 1885; 1930, 10 yrs ITL) and **Иван Кубадиевич** (b. 1884; 1930, executed).
   * **WWII Veterans:** **Петр Григорьевич Гульчеев** (Sr. Lt., Digora, 44th RD, Order of the Patriotic War 1st Class — `1418museum.ru`), **Афаил Андреевич Гульчеев** (1907–1978, Lt. Col., AA Artillery — `moypolk.ru`), **Александр Догаевич Гульчеев** (37th Army Voentorg — `pamyat-naroda.ru`).
 
-### Military Decorations & Uniform Analysis
+### Verified TsAMO Military Dossier & Uniform Analysis (`pamyat-naroda.ru`, 11 Documents)
 
-Examination of his uniform portrait ([`images/people/Hadjiismail_Gulcheev.jpg`](../images/people/Hadjiismail_Gulcheev.jpg)) alongside family records confirms:
+Live archival verification on `pamyat-naroda.ru` (**[Main 11-Doc Hero Profile](https://pamyat-naroda.ru/heroes/person-hero93905845/)** | **[Officer Service Card УПК](https://pamyat-naroda.ru/heroes/kld-card_uchet_officer3883776/)** | **[TsAMO Personal File Card № 1067050, Box Г-2684](https://pamyat-naroda.ru/heroes/kld-card_kld243403/)** | **[1985 Jubilee Card](https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1518557374/)**) alongside his uniform portrait ([`images/people/Hadjiismail_Gulcheev.jpg`](../images/people/Hadjiismail_Gulcheev.jpg)) confirms his full career:
 
-1. **Rank & Unit:** **Senior Lieutenant (`Старший лейтенант`)**, **261st Guards Rifle Regiment** (*261-й гвардейский стрелковый полк*).
-
-2. **Right Breast (Combat Orders & Wound Stripe):**
-
-   * **Order of the Patriotic War (`Орден Отечественной войны`)** — large five-pointed radiating star.
-
-   * **Order of the Red Star (`Орден Красной Звезды`)** — smaller five-pointed star next to it.
-
-   * **Combat Wound Stripe (`Нашивка за ранение`)** — horizontal ribbon stripe worn above the orders on the right breast.
-
-3. **Left Breast (Guards Badge & Campaign Medals):**
-
-   * **Soviet Guards Badge (`Гвардия`)** — confirming his unit held Guards status.
-   * **Combat Path Verification Note:** The **261st Guards Rifle Regiment** (*87th Guards Rifle Division*, formed April 16, 1943 from the 1051st Rifle Regiment / 300th Rifle Division after **Stalingrad**) fought in the Donbass (1943), Crimea / Perekop & Sevastopol (1944), Lithuania, and **East Prussia (Assault on Königsberg, April 1945)** — not Warsaw or Berlin (1st Belorussian Front). Because Hadjiismail wears a **Combat Wound Stripe**, he was likely **reassigned from hospital to a 1st Belorussian Front unit** for the 1945 Warsaw–Berlin offensive, or one of the ribbons in the black-and-white portrait may be *For the Capture of Königsberg*; his TsAMO award cards (*наградные листы*) on `pamyat-naroda.ru` will settle this definitively.
-
-   * **Medal "For the Defense of Stalingrad"** (*За оборону Сталинграда*)
-
-   * **Medal "For the Liberation of Warsaw"** (*За освобождение Варшавы*)
-
-   * **Medal "For the Capture of Berlin"** (*За взятие Берлина*)
-
-   * **Medal "For the Victory over Germany in the Great Patriotic War 1941–1945"** (*За победу над Германией*)
+1. **Identity & Pre-War Service:** Recorded as **Гульчеев Хаджиисмаил Шамилович** (*Hadjiismail Shamilovich Gulcheev*), confirming his father's name **Shamil** (`@I0121@`). Exact DOB **`29.04.1906`**, North Ossetia, Irafsky District, village Chikola. CPSU(b) member since **1931**; military service **`11.11.1933 – 03.08.1946`**; drafted to the front from **Ordzhonikidze RVK (Surakhani), Baku, Azerbaijan SSR** on **July 16, 1942** — confirming he was already living in Surakhani/Baku prior to WWII.
+2. **Rank, Units & Combat Path:** **Lieutenant → Senior Lieutenant (`Старший лейтенант`)**. Served in the **261st Rifle Regiment** (*261 сп*, `274 сд`, 33rd Army, Western Front) and as **Party Organizer of the 1st Battalion (`парторг 1 дивизиона`)**, **814th Artillery Regiment**, **274th Rifle Yartsevo Division** (*274 сд*, 61st/91st Rifle Corps, 69th Army, **1st Belorussian Front**) — explaining his verified medals for **Stalingrad, Warsaw, and Berlin**.
+3. **Combat Wound:** Wounded in action on **September 8, 1942** (`ранен 8.09.42 г.`), matching the **Combat Wound Stripe (`Нашивка за ранение`)** on his uniform portrait.
+4. **Verified Orders & Medals:**
+   * **Order of the Badge of Honor (*Орден «Знак Почёта»*):** Pre-war Supreme Soviet Decree of **May 25, 1940** (TsAMO shkaf 24, yashchik 18).
+   * **Medal "For the Defense of Stalingrad":** Award document dated **December 22, 1942** (presented December 16, 1943).
+   * **Order of the Red Star (*Орден Красной Звезды*):** Order № `50/н`, **August 30, 1944** (274th RD, 61st RC, 69th Army, 1st Belorussian Front) — [Award Sheet](https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie34323477/). Cited for organizing artillery crossings of the **Western Bug** (July 17–31, 1944; crossed under enemy fire July 20 to deploy a battery) and **Vistula** (July 28–30, 1944), and personally fighting off counterattacks with submachine gun and grenades (eliminating up to 15 enemy soldiers).
+   * **Order of the Patriotic War, 2nd Class (1st Award):** 91st Rifle Corps Order № `528/н`, **March 25, 1945**.
+   * **Order of the Patriotic War, 2nd Class (2nd Award):** 91st Rifle Corps Order № `100`, **May 19, 1945** — [Award Sheet](https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie26028567/). Cited during the **breakthrough on the left bank of the Oder**, the offensive toward **Berlin**, and fighting in **Doberin (`г. Добберин`)**, fighting alongside reconnaissance scouts and destroying an enemy mortar battery and up to 40 enemy soldiers.
+   * **Campaign Medals:** *For the Liberation of Warsaw* (`09.06.1945`), *For the Capture of Berlin* (`09.06.1945`), and *For the Victory over Germany* (`09.05.1945`).
+   * **1985 Jubilee Order of the Patriotic War, 1st Class:** Document № `78`, **April 6, 1985** (TsAMO shkaf 13, yashchik 4).
+   * *(Additional Chikola collateral Gulcheev veterans located on `pamyat-naroda.ru`: **Алейхан/Алихан Догоевич Гульчеев**, b. 1906, Chikola; **Ахмет Самелович Гульчеев**, b. 1918/1921, Chikola, KIA/MIA Feb 1942.)*
 
 ### Archival Search Guide (`pamyat-naroda.ru`)
 
@@ -227,7 +217,7 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
     1. **Kursum (Kürsüm / Gülsüm, b. 1912, `@I6000000003244590852@`)**
 
-    2. **Negmatin (Nəcməddin, `@I6000000003253364983@`)** — conscripted from Amirjan in 1941; WWII veteran (Azerbaijani National Division, 1942–1945); father of **Fahradin Kerimov** (b. Aug 14, 1951)
+    2. **Negmatin (Nəcməddin, b. 1925, `@I6000000003253364983@`)** — exact birth year **1925** in **Khizi** confirmed via TsAMO 1985 Jubilee Card ([`Керимов Наджемеддин Халигович`](https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1523069990/), Order of the Patriotic War 2nd Class, Doc № `78`, April 6, 1985, TsAMO shkaf 25, yashchik 2); WWII veteran (Azerbaijani National Division, 1942–1945); father of **Fahradin Kerimov** (b. Aug 14, 1951)
 
     3. **Zarifa Rzaeva (`@I6000000003253481622@`)**
 
@@ -253,9 +243,10 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 * **Historical Geography & Naming Conventions:** Lived in **Baku City**. Agakerim was the son of **Mürsəl Kerimov (`@I0112@`)**, which explains his preserved traditional appellation **"Aghakerim Kerimov Myursel"** (*Ağakərim Kərimov Mürsəl* / patronymic *Mürsəl oğlu* / *Мюрсал-оглы*). Agakerim was a **prominent farmer** in the Baku region.
 
-* **Patriarch Mürsəl Kerimov & Family Origins:** Family oral tradition recalls Mürsəl Kerimov as a formidable **fighter and wrestler** (*pəhləvan*). According to family lore, he is believed to have originated from the **Dagestan** region of the Caucasus. A notable family story recounts that he was pressured to throw a fight/match, but defiantly refused to do so and won; because of this, he was forced to flee his home region to Azerbaijan, where he settled in Baku and established the Kerimov family.
+* **Patriarch Mürsəl Kerimov & Family Origins:** Family oral tradition recalls Mürsəl Kerimov as a formidable **fighter and wrestler** (*pəhləvan*). According to family lore, he is believed to have originated from the **Dagestan** region of the Caucasus. A notable family story recounts that he was pressured to throw a fight/match, but defiantly refused to do so and won; because of this, he was forced to flee his home region to Azerbaijan, where he settled in Baku and established the Kerimov family. *(Historical Context: 19th-century Baku/Absheron [Maştağa, Balaxanı, Zabrat] and southern Dagestan [Derbent/Makhachkala] formed a tightly interconnected **zorxana** and **pəhləvan** wrestling circuit—epitomized by Absheron champion **Hüseynqulu Hacı Mürsəl oğlu** [1789–1871] and his disciples—providing natural refuge and community networks for Dagestani wrestlers relocating to Baku.)*
 
 * **Descendants & Physical Traits:** Father of 6 sons with Fatima Kerimova: **Baba Kerimov (`@I6000000003244579993@`, 1932–1995)**, **Salim Kerimov (`@I6000000003244660796@`)**, **Saidular Kerimov (`@I6000000003244761781@`)**, **Yavar Kerimov (`@I6000000003244802172@`)**, **Sultan Kerimov (`@I6000000004691462736@`, b. 1920)**, and **Asad Kerimov (`@I6000000003244562640@`)**. A striking genetic eye color distinction is documented in family tradition: **Baba, Salim, Saidular, Yavar, and Sultan all had blue eyes**, while **only Asad had brown eyes**. Baba married **Firangiz Kerimova (`@I6000000003244583152@`, 1935–2025)**; the naming of his son *Baba* (meaning grandfather/elder in Azerbaijani) preserved the memory of an earlier generation patriarch.
+  * **Possible WWII Record for Sultan Kerimov (`@I6000000004691462736@`, Unconfirmed Candidate):** [`Керимов Султан Ага-Керим-оглы`](https://pamyat-naroda.ru/heroes/person-hero37540388/) (Jr. Sergeant, 419th Separate Anti-Aircraft Artillery Battalion, 86th PVO Division; Medal *"For the Defense of the Caucasus"*, Sept 1, 1945 — no birth year/city listed on the card).
 
 * **Archival Records in ARDTA & Regional Repositories:**
   * **Fond 290 (Baku Shia Mosques):** Marriage entry for Agakerim Kerimov and Fatima Kerimova, registered at one of the historical inner-city Baku mosques (such as Taza Pir, Icherisheher Juma Mosque, or local mahalla mosques).
@@ -294,11 +285,11 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 * **Family in Surakhani:** Mehti Bagirov and his wife **Mrs. Bagirova (`@I0114@`)** were the parents of at least 6 children in Surakhani:
 
-  1. **Ibragim Bagirov (`@I6000000003244661591@`)**, who married **Shirin Bagirova (`@I6000000003244677973@`)**, daughter of **Baba (`@I0067@`)** and **Mrs. /___/ (`@I0115@`)**, and had **Kamil Bagirov (Dec 5, 1939 – Apr 25, 2005)**, who served as a **Central Committee Inspector of the Communist Party of Azerbaijan** overseeing Aghdam, Barda, Aghjabadi, and a neighboring district (see Section 5).
+  1. **Ibragim Bagirov (`@I6000000003244661591@`)**, **Confirmed WWII Home Front Record:** Served as **Head of the 5th Oil Field of Trust "Kaganovichneft"** (*заведующий 5-м промыслом треста «Кагановичнефть»*, Baku) and was awarded the **Order of the Red Banner of Labor (*Орден Трудового Красного Знамени*)** by Decree of the Presidium of the Supreme Soviet № `605/150` dated **February 6, 1942** ([GARF Fond Р-7523, Op. 4, Delo 59, p. 2, item 18](https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie1560674652/)). Married **Shirin Bagirova (`@I6000000003244677973@`)**, daughter of **Baba (`@I0067@`)** and **Mrs. /___/ (`@I0115@`)**, and had **Kamil Bagirov (Dec 5, 1939 – Apr 25, 2005)**, who served as a **Central Committee Inspector of the Communist Party of Azerbaijan** overseeing Aghdam, Barda, Aghjabadi, and a neighboring district (see Section 5).
 
-  2. **Yousif Bagirov (`@I6000000004371589557@`)**
+  2. **Yousif Bagirov (`@I6000000004371589557@`)** — *(Possible WWII Record, Unconfirmed Candidate: [`Багиров Юсуф Мехтлевич`](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1987361463/), b. 1921, Sgt., 180th Army Reserve Rifle Regt. / 315th RD; no birthplace listed.)*
 
-  3. **Bagir Bagirov (`@I6000000004371641630@`)**
+  3. **Bagir Bagirov (`@I6000000004371641630@`)** — *(Possible WWII Record, Unconfirmed Candidate: [`Багиров Багир Михтеевич / Махтиевич`](https://pamyat-naroda.ru/heroes/person-hero92643763/), b. 1914, Baku, drafted via Leninsky/Kirovsky RVK, Sr. Tech-Lt., 1945th Howitzer Art. Regt. / 5th Artillery Brigade, 2× Order of the Red Star.)*
 
   4. **Sona Bagirova (`@I6000000007514987236@`)**
 

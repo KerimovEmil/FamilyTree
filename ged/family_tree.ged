@@ -1474,12 +1474,14 @@
 1 SEX M
 1 BIRT Y
 1 DEAT Y
+1 OCCU Head of 5th Oil Field, Trust "Kaganovichneft" (Baku)
 1 FAMC @F6000000004371641634@
 2 PEDI birth
 1 FAMS @F6000000003244661596@
+1 NOTE Confirmed WWII Home Front Record (Pamyat Naroda / GARF): Багиров Ибрагим Мехти-оглы, Head of the 5th Oil Field of Trust "Kaganovichneft" (Baku), awarded the Order of the Red Banner of Labor (Орден Трудового Красного Знамени) by Decree of the Presidium of the Supreme Soviet No. 605/150 dated February 6, 1942 (GARF, Fond R-7523, Op. 4, Delo 59, p. 2, item 18; https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie1560674652/).
 1 CHAN
-2 DATE 26 NOV 2014
-3 TIME 18:08:37
+2 DATE 18 DEC 2026
+3 TIME 21:00:00
 0 @I6000000003244669813@ INDI
 1 NAME Firangiz /Kerimova/
 2 GIVN Firangiz
@@ -1565,7 +1567,7 @@
 2 PLAC North Ossetian Autonomous Soviet Socialist Republic, Irafsky district, village. Chicola
 1 DEAT Y
 2 DATE 1987
-1 OCCU Senior Lieutenant, 261st Guards Rifle Regiment (WWII)
+1 OCCU Senior Lieutenant, 261st Rifle Regt. & 814th Artillery Regt., 274th Rifle Division (WWII)
 1 FAMC @F6000000004371293691@
 2 PEDI birth
 1 FAMS @F6000000003244679664@
@@ -2236,16 +2238,21 @@
 2 TYPE married
 2 GIVN Negmatin
 2 SURN Kerimov
+1 NAME Наджемеддин Халигович /Керимов/
+2 TYPE aka
+2 NOTE Russian / Soviet military records (TsAMO 1985 Jubilee Card)
 1 SEX M
-1 BIRT Y
+1 BIRT
+2 DATE 1925
+2 PLAC Khizi, Khizi District, Azerbaijan SSR
 1 DEAT Y
 1 FAMC @F6000000003253481626@
 2 PEDI birth
 1 FAMS @F6000000004691603038@
 1 NOTE @N0018@
 1 CHAN
-2 DATE 26 NOV 2014
-3 TIME 19:43:09
+2 DATE 18 DEC 2026
+3 TIME 21:00:00
 0 @I6000000003253481622@ INDI
 1 NAME Zarifa /Rzaeva/
 2 GIVN Zarifa
@@ -3586,9 +3593,10 @@
 1 FAMC @F6000000004371641634@
 2 PEDI birth
 1 FAMS @F6000000004371716134@
+1 NOTE Possible WWII Record (Unconfirmed Candidate, Pamyat Naroda): Багиров Юсуф Мехтлевич (b. 1921, Sergeant, 180th Army Reserve Rifle Regt. / 315th Rifle Division; no birthplace recorded; https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1987361463/).
 1 CHAN
-2 DATE 2 DEC 2014
-3 TIME 20:43:28
+2 DATE 18 DEC 2026
+3 TIME 21:00:00
 0 @I6000000004371593504@ INDI
 1 NAME Mariam /Bagirova/
 2 GIVN Mariam
@@ -3648,9 +3656,10 @@
 1 FAMC @F6000000004371641634@
 2 PEDI birth
 1 FAMS @F6000000004371593509@
+1 NOTE Possible WWII Record (Unconfirmed Candidate, Pamyat Naroda): Багиров Багир Михтеевич / Махтиевич (b. 1914, Baku; drafted via Leninsky/Kirovsky RVK, Baku; Sr. Tech-Lieutenant, 1945th Howitzer Art. Regt. / 5th Artillery Brigade; awarded 2x Order of the Red Star; https://pamyat-naroda.ru/heroes/person-hero92643763/).
 1 CHAN
-2 DATE 2 DEC 2014
-3 TIME 20:43:27
+2 DATE 18 DEC 2026
+3 TIME 21:00:00
 0 @I6000000004371653622@ INDI
 1 NAME Aydin /Bagirov/
 2 GIVN Aydin
@@ -4171,9 +4180,10 @@
 1 FAMC @F6000000003244660800@
 2 PEDI birth
 1 NOTE Had blue eyes (like his brothers Baba, Salim, Saidular, and Yavar; only their brother Asad had brown eyes).
+1 CONT Possible WWII Record (Unconfirmed Candidate, Pamyat Naroda): Керимов Султан Ага-Керим-оглы (Jr. Sergeant, 419th Separate Anti-Aircraft Artillery Battalion, 86th PVO Division; awarded Medal "For the Defense of the Caucasus" on Sept 1, 1945; no birth year or city listed on card; https://pamyat-naroda.ru/heroes/person-hero37540388/).
 1 CHAN
-2 DATE 15 NOV 2026
-3 TIME 18:00:00
+2 DATE 18 DEC 2026
+3 TIME 21:00:00
 0 @I6000000004691476802@ INDI
 1 NAME Samandar /Rzaev/
 2 GIVN Samandar
@@ -6690,13 +6700,13 @@
 1 DEAT Y
 1 FAMS @F0121@
 0 @I0121@ INDI
-1 NAME ___ /Gulcheev/
-2 GIVN ___
+1 NAME Shamil /Gulcheev/
+2 GIVN Shamil
 2 SURN Gulcheev
-1 NAME ___ /Гульчеев/
+1 NAME Шамиль /Гульчеев/
 2 TYPE aka
-2 NOTE Russian Cyrillic
-1 NAME ___ /Гулчетæ/
+2 NOTE Russian Cyrillic (confirmed via son Hadjiismail's TsAMO patronymic Шамилович)
+1 NAME Шамил /Гулчетæ/
 2 TYPE aka
 2 NOTE Digor-Ossetian
 1 SEX M
@@ -6942,11 +6952,11 @@
 0 @N0011@ NOTE got married to a canadian azeri, and lives in canada
 0 @N0012@ NOTE in ukraine
 0 @N0013@ NOTE Aries
-0 @N0014@ NOTE Military rank: Senior Lieutenant | Military unit: 261st Guards Rifle Regiment (WWII)
-1 CONT Campaign Medals: Medal "For the Defense of Stalingrad", Medal "For the Liberation of Warsaw", Medal "For the Capture of Berlin", Medal "For the Victory over Germany in the Great Patriotic War of 1941-1945"
-1 CONT Combat Orders & Badges (verified from uniform portrait): Order of the Patriotic War, Order of the Red Star, Soviet Guards Badge ("Гвардия"), and Combat Wound Stripe ("Нашивка за ранение")
-1 CONT Military History Note: The 261st Guards Rifle Regiment (87th Guards Rifle Division, formed April 16, 1943 from the 1051st Rifle Regiment / 300th Rifle Division after Stalingrad) fought in Donbass, Crimea (Sevastopol), Lithuania, and East Prussia (Königsberg, April 1945); his wound stripe suggests a possible post-wound reassignment to a 1st Belorussian Front unit for Warsaw/Berlin (to be confirmed via TsAMO award cards on pamyat-naroda.ru).
-1 CONT Heritage & Historical Context: Born April 29, 1906 in Chikola (founded 1852 as Volno-Magometanskoye), Irafsky District, North Ossetia, from the Digor-Ossetian Gulcheev (Гулчетæ / Гульчеевы) clan — just three months after Col. V. P. Lyakhov's Jan 26, 1906 punitive artillery expedition against Volno-Magometanskoye. Chikola was occupied during WWII in Nov 1942 and liberated Jan 1, 1943 while he fought at Stalingrad. Together with Praskovia Gulchieva, he adopted Svetlana (Apr 29, 1943 - Oct 20, 2011), who shared his exact birthday (April 29).
+0 @N0014@ NOTE Verified TsAMO Military Dossier (Pamyat Naroda, 11 documents): Гульчеев Хаджиисмаил Шамилович (Hadjiismail Shamilovich Gulcheev) — confirming father's given name Shamil (@I0121@). Born April 29, 1906 in Chikola, Irafsky District, North Ossetia; CPSU(b) member since 1931; military service Nov 11, 1933 – Aug 3, 1946; drafted from Ordzhonikidze RVK (Surakhani), Baku, Azerbaijan SSR on July 16, 1942.
+1 CONT Rank & Units: Senior Lieutenant; 261st Rifle Regiment (274th Rifle Division, 33rd Army, Western Front) and Party Organizer of 1st Battalion (парторг 1 дивизиона), 814th Artillery Regiment, 274th Rifle Yartsevo Division (61st/91st Rifle Corps, 69th Army, 1st Belorussian Front). Wounded in combat on Sept 8, 1942 (matching the wound stripe on his uniform portrait).
+1 CONT Verified Orders & Medals: Order of the Badge of Honor (May 25, 1940); Medal "For the Defense of Stalingrad" (Dec 22, 1942); Order of the Red Star (Order No. 50/n, Aug 30, 1944 — for organizing Western Bug & Vistula crossings under fire and personally eliminating up to 15 enemy soldiers); 2x Order of the Patriotic War 2nd Class (March 25, 1945 & May 19, 1945 — for the Oder breakthrough, Berlin offensive, and street fighting in Doberin, destroying an enemy mortar battery and up to 40 enemy soldiers); Medals "For the Liberation of Warsaw", "For the Capture of Berlin", and "For the Victory over Germany"; 1985 Jubilee Order of the Patriotic War 1st Class (April 6, 1985, Doc No. 78).
+1 CONT Archive Links: https://pamyat-naroda.ru/heroes/person-hero93905845/ | Officer Card (UPK): https://pamyat-naroda.ru/heroes/kld-card_uchet_officer3883776/ | TsAMO Personal File Card No. 1067050 (Box Г-2684).
+1 CONT Heritage & Family: Born in Chikola (founded 1852 as Volno-Magometanskoye), Digor-Ossetian Gulcheev (Гулчетæ / Гульчеевы) clan, three months after Col. V. P. Lyakhov's Jan 26, 1906 punitive expedition. Together with Praskovia Gulchieva, adopted Svetlana (Apr 29, 1943 – Oct 20, 2011), who shared his exact birthday (April 29).
 0 @N0015@ NOTE Born May 22, 1903 in Amirjan (Əmircan), Baku (previously estimated as 1906). Studied law and served as a judge/jurist in Khizi (Xızı), where he married Kursum (Gülsüm) Kerimova, and later in Baku.
 1 CONT Drafted into the Red Army in 1941 (Crimean Front) during WWII; captured in 1943 and worked as an archivist/journalist for the "Azərbaycan" newspaper in Berlin (1943-1945).
 1 CONT Held in an Allied POW camp in Naples, Italy (1945); rescued from forced Soviet repatriation by King Farouk of Egypt (staying in Egypt 1946-1948/1949), where he managed the royal agricultural estate near Cairo.
@@ -6958,9 +6968,9 @@
 0 @N0016@ NOTE Courtship & Marriage: In Khizi, young judge Aligeidar Suleimanov arranged to drop a bucket of water from the second floor so she would look up, finally allowing him to see her face and fall in love. When her father Halig initially refused permission for the marriage, Aligeidar briefly held Halig in jail until Halig's relative went to Amirjan to investigate Aligeidar's background (by chance encountering Aligeidar's own uncle upon arrival).
 1 CONT Married Aligeidar and raised 5 children in Baku (Sonia, Maxura, Firangiz, Ahmad, Bahram). After Aligeidar went missing in WWII, she never remarried, reconnecting with him by letter via Maestro Niyazi in autumn 1966 before passing away in 1992.
 0 @N0017@ NOTE According to the family biography "Yaman Ayrılık", died tragically at a young age in Baku from a stray police bullet.
-0 @N0018@ NOTE Son of Halig Kerimov (@I6000000003253617049@) and Javahir Kerimova (@I6000000003253500332@) from Khizi.
+0 @N0018@ NOTE Son of Halig Kerimov (@I6000000003253617049@) and Javahir Kerimova (@I6000000003253500332@) from Khizi. Born 1925 in Khizi, Khizi District, Azerbaijan SSR (confirmed via TsAMO 1985 Jubilee Card: Керимов Наджемеддин Халигович).
 1 CONT Moved from Khizi to Amirjan (Baku) while very young in the 1930s due to family circumstances — raised in the household of his elder sister Kursum and brother-in-law Aligeidar Suleimanov to help support Halig Kerimov's large family.
-1 CONT Conscripted from Amirjan in 1941 during World War II and fought in heavy combat against German forces in the Azerbaijani National Division (1942-1945).
+1 CONT Conscripted from Amirjan during World War II and fought against German forces in the Azerbaijani National Division (1942–1945). Awarded the 1985 Jubilee Order of the Patriotic War, 2nd Class (Doc No. 78, April 6, 1985; TsAMO shkaf 25, yashchik 2; https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1523069990/).
 1 CONT Sent to Leningrad (St. Petersburg) after the war for reconstruction work until 1950, when he returned to Azerbaijan and lived briefly in his native Khizi village, where his eldest son Fəxrəddin (Fahradin) was born on August 14, 1951. Before Fahradin turned one year old, the family permanently relocated back to Amirjan, Baku.
 0 @N0019@ NOTE Daughter of ___ Belin (@I0117@) and niece of Canan (@I0119@) at Princess Emine's Mermer Köşk in Istanbul; married Ali Haydar Aras (Aligeidar Suleimanov, @I6000000003244799397@) in 1951 in Istanbul and raised their adopted daughter Samiye Kaplan (@I0104@).
 0 @N0020@ NOTE Adopted daughter of Ali Haydar Aras (Aligeidar Suleimanov, @I6000000003244799397@) and Nazik Belin (@I6000000003692965187@) in Gemiç (Gemlik, Bursa); biological daughter of Mustafa Çakıcı (@I0116@). Author of the biographical novel "Yaman Ayrılık" (2017) chronicling her father's life and the 2007/2010 family reunion between Turkey, Germany, and Baku.
@@ -7012,7 +7022,7 @@
 1 CONT Wife of Baba (@I0067@).
 0 @N0034@ NOTE Biological father of Samiye Kaplan (@I0104@). Seasonal agricultural and olive worker in Gemiç (Gemlik, Bursa, Turkey).
 0 @N0035@ NOTE Senior administrator and prominent household figure at Princess Emine Tevhide's Mermer Köşk in Istanbul. Maternal aunt of Nazik Belin (@I6000000003692965187@); arranged the introduction and marriage of Nazik Belin to Ali Haydar Aras (Aligeidar Suleimanov, @I6000000003244799397@) in Istanbul in 1951.
-0 @N0036@ NOTE Patriarch of the Gulcheev (Гулчетæ) family in Chikola (founded 1852 as Volno-Magometanskoye), Irafsky District, North Ossetia. Father of Hadjiismail Gulcheev (@I6000000003244679659@), Hagjimurad Gulchiev (@I6000000004371293686@), Lisa Gulchieva (@I6000000007514876787@), and Rosa Gulchieva (@I6000000007515168201@).
+0 @N0036@ NOTE Shamil Gulcheev (Шамиль Гульчеев) — Patriarch of the Gulcheev (Гулчетæ) family in Chikola (founded 1852 as Volno-Magometanskoye), Irafsky District, North Ossetia. Given name Shamil confirmed from son Hadjiismail's TsAMO WWII military service records (Гульчеев Хаджиисмаил Шамилович). Father of Hadjiismail Gulcheev (@I6000000003244679659@), Hagjimurad Gulchiev (@I6000000004371293686@), Lisa Gulchieva (@I6000000007514876787@), and Rosa Gulchieva (@I6000000007515168201@).
 1 CONT Published Primary Source: Household recorded in the 1886 Family Lists of Volno-Magometanskoye (Chikola), 3rd Section of Vladikavkaz Okrug, Terek Oblast (TsGA RSO-Alania, Fond 30), published in print in "Архивный фонд Осетии. Посемейные списки населенных пунктов Владикавказского округа Терской области на 1886 год. Том 9" (Vladikavkaz: ИПП "Веста", 2023, 318 pp.).
 0 @N0037@ NOTE Fəxrəddin Nəcməddin oğlu Kərimov — prominent Azerbaijani oil-and-gas mining engineer-geologist and geoecologist.
 1 CONT Born August 14, 1951 in Khizi village (Xızı), eldest son of WWII veteran Nəcməddin (Negmatin) Kerimov (@I6000000003253364983@). Before turning one, his family moved permanently to Amirjan, Baku, where he attended Secondary Schools #97 and #226 (1958-1968).
