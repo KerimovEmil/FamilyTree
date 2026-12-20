@@ -114,7 +114,7 @@ Tarix: [GÜN / AY / İL]
    • Халиг Керимов (Халик Керим-оглы / Xaliq Kərimov / خالق كریموف)
      - Год рождения: около 1880 г.
      - Место жительства: с. Хизы, Хызинско-Бармахский участок, Кубинский уезд, Бакинская губерния.
-     - Ориентир для поиска: В Посемейных списках 1886 года по с. Хизы Кубинского уезда (Фонд 43) должен быть записан ребенком в возрасте около 6 лет в составе двора своего отца (Керим-оглы).
+     - Ориентир для поиска: В Посемейных списках 1886 года по с. Хизы Кубинского уезда (Фонд 43) должен быть записан ребенком в возрасте около 6 лет в составе двора своего отца Керима.
      - Супруга: Джавахир Керимова (Джаваир ... кызы, род. ок. 1885 г.).
      - Дети (всего 7 детей): дочь Курсум (Гюльсум) Керимова/Сулейманова (род. 1912 г.), сын Негматин (Наджмеддин) Керимов (род. ок. 1928 г.), Зарифа, Рухсара, Мании, Мирзакерим.
      - Интересующие фонды: Фонд 43 (Посемейные списки 1886 г. с. Хизы, Кубинский уезд); Фонд 290 (Метрические книги мечети с. Хизы).
@@ -187,7 +187,7 @@ The target individuals and their historic administrative locations are as follow
    - Key Individual: Halig Kerimov (Xaliq Kərimov / Халиг Керимов / خالق كریموف)
    - Year of Birth: c. 1880.
    - Historical Location: Khizi village, Khizi-Barmak section, Kuba Uyezd, Baku Governorate (Note: administratively Kuba Uyezd, not Baku Uyezd).
-   - Search Coordinate: In the 1886 Family Lists (Fond 43) for Khizi village, he should be enumerated as a boy of ~6 years old in the household of his father (Kerim-ogly).
+   - Search Coordinate: In the 1886 Family Lists (Fond 43) for Khizi village, he should be enumerated as a boy of ~6 years old in the household of his father Kerim.
    - Wife: Javahir Kerimova (b. c. 1885).
    - Children (7 children total): Kursum (Gulsum) Suleimanova/Kerimova (b. 1912), Negmatin (Necmeddin) Kerimov (b. c. 1928), Zarifa, Ruhsara, Manii, Mirzakerim.
    - Primary Collections: Fond 43 (1886 Family Lists of Khizi village, Kuba Uyezd); Fond 290 (Khizi Mosque Metric Books).

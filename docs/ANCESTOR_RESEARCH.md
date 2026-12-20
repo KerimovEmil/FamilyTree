@@ -249,7 +249,7 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 * **Historical Geography & Digitized Directory Context (1916–1927):** Although Khizi is geographically linked to Absheron via modern roads, under the Russian Empire Khizi was the administrative center of the **Khizi-Barmak section (*Хызинско-Бармахский участок*)** of **Kuba Uyezd (*Кубинский уезд*)** in Baku Governorate — enumerated in ***Кавказский календарь на 1917 год*** (Stat. Dept. p. 9 / PDF p. 180) under **`Саядъ-Хизинское общество`** (`Саядъ-Хизы сел.` and `Шихъ-Хизы сел.`). By the early Soviet administrative reorganization documented in ***Все Закавказье на 1923 г.***, ***Весь Азербайджан на 1924 г.***, and ***Весь Баку на 1927 г.***, Khizi had been transferred into **Baku Uyezd** as **`Хизинский район`** (exclusively cultivating wheat and barley, with a local medical post under Dr. Kerbalaev in `сел. Хизы`, two rural libraries, a veterinary clinic, a District Soviet [`Райсовет`] chaired in 1926 by `Мамед Алиев`, and the Khizi District People's Court at Alty-Agach / Kizil-Burun where young **Aligeidar Suleimanov** served c. 1927–1928).
 
-* **1886 Family Lists (ARDTA Fond 43):** Halig Kerimov was born in 1880, meaning he was approximately **6 years old** when the 1886 Family Lists were compiled. He is registered as a young boy in the household of his father, the ancestral patriarch **Kerim Kerimov (`@I0110@` / *Керим Керим-оглы* / *Kərim Kərim oğlu*)**, in the village list of **село Хизы, Кубинский уезд**. Finding this entry identifies the great-grandfather and grandfather generations of Kursum Kerimova and Negmatin Kerimov, and provides the patronymic needed to link directly into the published **1831 Quba Province Cameral Description** (see [Phase 2](#phase-2-pre-1886-imperial-revisions-1831-1849-1863-1873--fond-43--fond-24) below).
+* **1886 Family Lists (ARDTA Fond 43):** Halig Kerimov was born in 1880, meaning he was approximately **6 years old** when the 1886 Family Lists were compiled. He is registered as a young boy in the household of his father, the ancestral patriarch **Kerim (`@I0110@` / *Керим [Имя отца]-оглы* / *Kərim [Ata adı] oğlu*; grouped retroactively under `Kerimov`)**, in the village list of **село Хизы, Кубинский уезд**. Finding this entry identifies the great-grandfather and grandfather generations of Kursum Kerimova and Negmatin Kerimov, and provides the patronymic needed to link directly into the published **1831 Quba Province Cameral Description** (see [Phase 2](#phase-2-pre-1886-imperial-revisions-1831-1849-1863-1873--fond-43--fond-24) below).
 
 * **Mosque Metric Books (ARDTA Fond 290):**
 
@@ -305,7 +305,7 @@ Under the 1872 imperial statute (*"Положение об управлении 
 
 * **Historical Geography:** Lived in **Amirjan (*Əmircan*)**, Baku Uyezd, 2nd Police Section. Amirjan is one of the oldest settlements of Absheron, home to the 14th-century Nizamaddin Mosque (1384) and the ancestral home of prominent Azerbaijani philanthropists Murtuza Mukhtarov and Shamsi Asadullayev.
 
-* **1886 Family Lists (ARDTA Fond 43):** Ahmed Suleimanov was born in the 1870s/1880s. In the 1886 Family Lists of Amirjan village (*село Амирджаны Бакинского уезда*), the household is registered under his father **Suleiman Suleimanov (`@I0108@` / *Süleyman Süleymanov*)**, with Ahmed and his brother (**Uncle Suleimanov `@I0109@`**) listed as young sons.
+* **1886 Family Lists (ARDTA Fond 43):** Ahmed Suleimanov was born in the 1870s/1880s. In the 1886 Family Lists of Amirjan village (*село Амирджаны Бакинского уезда*), the household is registered under his father **Suleiman (`@I0108@` / *Süleyman [Ata adı] oğlu* / *Сулейман [Имя отца]-оглы*; grouped retroactively under `Suleimanov`)**, with Ahmed and his brother (**Uncle Suleimanov `@I0109@`**) listed as young sons.
 
 * **The Uncle in Amirjan & Family Lore:** In the courtship tradition, when Halig Kerimov's emissary arrived in Amirjan from Khizi to investigate Aligeidar's family, the first person he met and questioned was Aligeidar's uncle (`@I0109@`). The uncle gave a glowing testimony of the family's integrity and standing, resolving the impasse.
 
@@ -354,7 +354,7 @@ Under the 1872 imperial statute (*"Положение об управлении 
   * **1878–1880** (Mehti's childhood): First pipelines from Surakhani to the Zikh pier (1878–1879) and opening of the **Baku–Sabunchi–Surakhani railway (1880)** — later upgraded in **1926** to the **first electric railway in the entire USSR** (during Ibragim Bagirov's youth).
   * **1932–1990 (Soviet Administrative Name):** Surakhani was administratively **Ordzhonikidze District (*Орджоникидзевский район*)** of Baku — critical when searching WWII conscription records (**Ordzhonikidze RVK**) for Ibragim, Yousif, and Bagir Mehti oglu Bagirov.
 
-* **1886 Family Lists (ARDTA Fond 43) — Archival Caveat:** Mehti Bagirov was born c. 1870–1885. In the 1886 Family Lists of Surakhani (*село Сураханы Бакинского уезда*), his father **Bagir Bagirov (`@I0113@` / *Bağır Bağırov*)** is recorded as head of household (*tüstü başçısı*), with Mehti listed as son. Because Surakhani and Balakhani were rapidly industrializing oilfield settlements (*промысловые места*) by 1886, ARDTA Fond 43 inquiries should check **both** rural village family lists and Baku Uyezd industrial/oilfield settlement registers.
+* **1886 Family Lists (ARDTA Fond 43) — Archival Caveat:** Mehti Bagirov was born c. 1870–1885. In the 1886 Family Lists of Surakhani (*село Сураханы Бакинского уезда*), his father **Bagir (`@I0113@` / *Bağır [Ata adı] oğlu* / *Багир [Имя отца]-оглы*; grouped retroactively under `Bagirov`)** is recorded as head of household (*tüstü başçısı*), with Mehti listed as son. Because Surakhani and Balakhani were rapidly industrializing oilfield settlements (*промысловые места*) by 1886, ARDTA Fond 43 inquiries should check **both** rural village family lists and Baku Uyezd industrial/oilfield settlement registers.
 
 * **Pre-1920 Mosque Metric Books (ARDTA Fond 290):** Because Surakhani's modern mosques (e.g., Heydar Mosque in Yeni Surakhani) were built after the 1990s, pre-1920 Shia vital records should be requested under **Surakhani village parish (`Сураханское сельское общество`)** and, if absent for a given year, cross-checked against neighboring historic **Amirjan**, **Balakhani**, and **Sabunchi** Shia parish metric books.
 
@@ -656,12 +656,12 @@ Because Russian imperial clerks, Soviet ZAGS registrars, Arabic-script Islamic m
 | **Ibragim Bagirov** (`@I6000000003244661591@`) | İbrahim Bağırov / İbrahim Mehdi oğlu | Ибрагим Багиров / Ибрагим Мехти-оглы | ابراهیم باقروف | Ibrahim Bagirov, Ibrahim Baghirov |
 | **Shirin Bagirova** (`@I6000000003244677973@`) | Şirin Bağırova / Şirin Baba qızı | Ширин Багирова / Ширин Баба-кызы | شیرین باقرووا | Shirin Bagirova |
 | **Hadjiismail Gulcheev** (`@I6000000003244679659@`) | Hadjiismail Gulcheev | Хаджиисмаил Гульчеев / Хаджи-Исмаил Гульчиев | — | Hadjismail Gulcheev, Гулчетæ Хадзыисмайл |
-| **Suleiman Suleimanov** (`@I0108@`) | Süleyman Süleymanov | Сулейман Сулейманов | سلیمان سلیمانوف | Suleyman Suleymanov |
+| **Suleiman Suleimanov** (`@I0108@`) | Süleyman *(retroactive: Süleymanov)* | Сулейман [Имя отца]-оглы *(retroactive: Сулейманов)* | سلیمان *(retroactive: سلیمانوف)* | Suleyman (no `-ov` surname in lifetime) |
 | **Uncle Suleimanov** (`@I0109@`) | Əmi Süleymanov | Дядя Сулейманов | عمو سلیمانوف | Uncle Suleimanov, Emi Suleymanov |
-| **Kerim Kerimov (Khizi)** (`@I0110@`) | Kərim Kərimov | Керим Керимов | كریم كریموف | Karim Karimov |
+| **Kerim Kerimov (Khizi)** (`@I0110@`) | Kərim *(retroactive: Kərimov)* | Керим [Имя отца]-оглы *(retroactive: Керимов)* | کریم *(retroactive: كریموف)* | Karim (no `-ov` surname in lifetime) |
 | **Seventh Child Kerimov** (`@I0111@`) | ___ Kərimov/a | ___ Керимов/а | ___ كریموف | ___ Kerimov |
 | **Mürsəl Kerimov (Baku)** (`@I0112@`) | Mürsəl Kərimov | Мюрсал Керимов | مرسل كریموف | Mursel Karimov |
-| **Bagir Bagirov** (`@I0113@`) | Bağır Bağırov | Багир Багиров | باقر باقروف | Baghir Baghirov |
+| **Bagir Bagirov** (`@I0113@`) | Bağır *(retroactive: Bağırov)* | Багир [Имя отца]-оглы *(retroactive: Багиров)* | باقر *(retroactive: باقروف)* | Baghir (no `-ov` surname in lifetime) |
 | **Mrs. Bagirova** (`@I0114@`) | ___ Bağırova | ___ Багирова | ___ باقرووا | ___ Bagirova |
 | **Mrs. /___/** (`@I0115@`) | ___ /___/ | ___ /___/ | ___ /___/ | ___ /___/ |
 
